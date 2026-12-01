@@ -20,7 +20,7 @@ jobs:
           python-version: "3.11"
 
       - name: Fetch latest SNOTEL data
-        run: python scripts/fetch_snow.py
+         run: python fetch_snow.py
 
       - name: Commit and push if changed
         run: |

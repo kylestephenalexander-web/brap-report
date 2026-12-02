@@ -1,0 +1,27 @@
+{
+  "stations": {
+    "tony-grove": {
+      "status": "pending"
+    },
+    "chalk-creek-1": {
+      "status": "pending"
+    },
+    "snowbird": {
+      "status": "pending"
+    },
+    "trial-lake": {
+      "status": "pending"
+    },
+    "togwotee-pass": {
+      "status": "pending"
+    }
+  },
+  "station_order": [
+    "tony-grove",
+    "chalk-creek-1",
+    "snowbird",
+    "trial-lake",
+    "togwotee-pass"
+  ],
+  "fetched_at_utc": null
+}

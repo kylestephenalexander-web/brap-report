@@ -6,14 +6,14 @@
         "triplet": "823:ut:SNTL",
         "elevation_ft": 8450
       },
-      "as_of": "2026-12-01 17:00",
+      "as_of": "2026-12-01 19:00",
       "current_snow_depth_in": 17.0,
-      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "current_snow_depth_as_of": "2026-12-01 19:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
           "high_f": 36.9,
-          "low_f": 28.8
+          "low_f": 29.8
         },
         "last_24h": {
           "snowfall_in": 0.0,
@@ -22,12 +22,12 @@
           "snow_density_pct": null
         },
         "last_48h": {
-          "snowfall_in": 2.0,
+          "snowfall_in": 1.0,
           "high_f": 36.9,
           "low_f": 28.0
         },
         "last_7d": {
-          "snowfall_in": 3.0,
+          "snowfall_in": 4.0,
           "high_f": 37.8,
           "low_f": 16.5
         }
@@ -40,14 +40,14 @@
         "triplet": "392:ut:SNTL",
         "elevation_ft": 9160
       },
-      "as_of": "2026-12-01 17:00",
+      "as_of": "2026-12-01 19:00",
       "current_snow_depth_in": 12.0,
-      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "current_snow_depth_as_of": "2026-12-01 19:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
           "high_f": 36.1,
-          "low_f": 31.6
+          "low_f": 31.8
         },
         "last_24h": {
           "snowfall_in": 1.0,
@@ -56,8 +56,8 @@
           "snow_density_pct": 10.0
         },
         "last_48h": {
-          "snowfall_in": 1.0,
-          "high_f": 38.5,
+          "snowfall_in": 2.0,
+          "high_f": 36.3,
           "low_f": 28.4
         },
         "last_7d": {
@@ -74,9 +74,9 @@
         "triplet": "474:ut:SNTL",
         "elevation_ft": 7920
       },
-      "as_of": "2026-12-01 17:00",
+      "as_of": "2026-12-01 19:00",
       "current_snow_depth_in": 14.0,
-      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "current_snow_depth_as_of": "2026-12-01 19:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
@@ -108,14 +108,14 @@
         "triplet": "766:ut:SNTL",
         "elevation_ft": 9170
       },
-      "as_of": "2026-12-01 17:00",
+      "as_of": "2026-12-01 19:00",
       "current_snow_depth_in": 22.0,
-      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "current_snow_depth_as_of": "2026-12-01 19:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
           "high_f": 36.7,
-          "low_f": 32.4
+          "low_f": 32.9
         },
         "last_24h": {
           "snowfall_in": 0.0,
@@ -125,7 +125,7 @@
         },
         "last_48h": {
           "snowfall_in": 0.0,
-          "high_f": 38.3,
+          "high_f": 37.4,
           "low_f": 30.0
         },
         "last_7d": {
@@ -142,20 +142,20 @@
         "triplet": "828:ut:SNTL",
         "elevation_ft": 9970
       },
-      "as_of": "2026-12-01 17:00",
+      "as_of": "2026-12-01 19:00",
       "current_snow_depth_in": 13.0,
-      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "current_snow_depth_as_of": "2026-12-01 19:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
           "high_f": 28.9,
-          "low_f": 23.7
+          "low_f": 24.1
         },
         "last_24h": {
-          "snowfall_in": 1.0,
+          "snowfall_in": 2.0,
           "high_f": 28.9,
           "low_f": 19.2,
-          "snow_density_pct": null
+          "snow_density_pct": 5.0
         },
         "last_48h": {
           "snowfall_in": 1.0,
@@ -176,9 +176,9 @@
         "triplet": "822:wy:SNTL",
         "elevation_ft": 9590
       },
-      "as_of": "2026-12-01 17:00",
+      "as_of": "2026-12-01 19:00",
       "current_snow_depth_in": 24.0,
-      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "current_snow_depth_as_of": "2026-12-01 19:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
@@ -213,5 +213,5 @@
     "trial-lake",
     "togwotee-pass"
   ],
-  "fetched_at_utc": "2026-12-02T01:45:37Z"
+  "fetched_at_utc": "2026-12-02T03:46:39Z"
 }

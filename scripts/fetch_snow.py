@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Fetches hourly SNOTEL data for one or more stations and computes, per station:
-  - snowfall totals over the last 24h / 48h / 7 days (change in snow depth)
+  - snowfall totals over the last 12h / 24h / 48h / 7 days (change in snow depth)
   - high / low observed air temperature over each of those windows
   - current total snow depth
   - snow density (%) for the last 24h only: change in snow water equivalent
@@ -26,6 +26,7 @@ from datetime import datetime, timedelta
 STATIONS = [
     {"key": "tony-grove", "name": "Tony Grove Lake", "triplet": "823:ut:SNTL", "elevation_ft": 8450},
     {"key": "chalk-creek-1", "name": "Chalk Creek #1", "triplet": "392:ut:SNTL", "elevation_ft": 9160},
+    {"key": "farmington", "name": "Farmington", "triplet": "474:ut:SNTL", "elevation_ft": 7920},
     {"key": "snowbird", "name": "Snowbird", "triplet": "766:ut:SNTL", "elevation_ft": 9170},
     {"key": "trial-lake", "name": "Trial Lake", "triplet": "828:ut:SNTL", "elevation_ft": 9970},
     {"key": "togwotee-pass", "name": "Togwotee Pass", "triplet": "822:wy:SNTL", "elevation_ft": 9590},
@@ -175,6 +176,7 @@ def fetch_station(station):
         current_swe, _ = latest_value(rows, "wteq")
 
         periods = {
+            "last_12h": period_stats(rows, latest_dt, 12, current_depth, current_swe),
             "last_24h": period_stats(rows, latest_dt, 24, current_depth, current_swe, with_density=True),
             "last_48h": period_stats(rows, latest_dt, 48, current_depth, current_swe),
             "last_7d": period_stats(rows, latest_dt, 24 * 7, current_depth, current_swe),

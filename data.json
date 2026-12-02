@@ -1,27 +1,217 @@
 {
   "stations": {
     "tony-grove": {
-      "status": "pending"
+      "station": {
+        "name": "Tony Grove Lake",
+        "triplet": "823:ut:SNTL",
+        "elevation_ft": 8450
+      },
+      "as_of": "2026-12-01 17:00",
+      "current_snow_depth_in": 17.0,
+      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 36.9,
+          "low_f": 28.8
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 36.9,
+          "low_f": 28.0,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 2.0,
+          "high_f": 36.9,
+          "low_f": 28.0
+        },
+        "last_7d": {
+          "snowfall_in": 3.0,
+          "high_f": 37.8,
+          "low_f": 16.5
+        }
+      },
+      "status": "ok"
     },
     "chalk-creek-1": {
-      "status": "pending"
+      "station": {
+        "name": "Chalk Creek #1",
+        "triplet": "392:ut:SNTL",
+        "elevation_ft": 9160
+      },
+      "as_of": "2026-12-01 17:00",
+      "current_snow_depth_in": 12.0,
+      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 36.1,
+          "low_f": 31.6
+        },
+        "last_24h": {
+          "snowfall_in": 1.0,
+          "high_f": 36.1,
+          "low_f": 28.4,
+          "snow_density_pct": 10.0
+        },
+        "last_48h": {
+          "snowfall_in": 1.0,
+          "high_f": 38.5,
+          "low_f": 28.4
+        },
+        "last_7d": {
+          "snowfall_in": 2.0,
+          "high_f": 44.2,
+          "low_f": 15.6
+        }
+      },
+      "status": "ok"
+    },
+    "farmington": {
+      "station": {
+        "name": "Farmington",
+        "triplet": "474:ut:SNTL",
+        "elevation_ft": 7920
+      },
+      "as_of": "2026-12-01 17:00",
+      "current_snow_depth_in": 14.0,
+      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 40.5,
+          "low_f": 32.4
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 40.5,
+          "low_f": 32.4,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 0.0,
+          "high_f": 40.5,
+          "low_f": 32.4
+        },
+        "last_7d": {
+          "snowfall_in": 0.0,
+          "high_f": 41.4,
+          "low_f": 17.2
+        }
+      },
+      "status": "ok"
     },
     "snowbird": {
-      "status": "pending"
+      "station": {
+        "name": "Snowbird",
+        "triplet": "766:ut:SNTL",
+        "elevation_ft": 9170
+      },
+      "as_of": "2026-12-01 17:00",
+      "current_snow_depth_in": 22.0,
+      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 36.7,
+          "low_f": 32.4
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 36.7,
+          "low_f": 31.5,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 0.0,
+          "high_f": 38.3,
+          "low_f": 30.0
+        },
+        "last_7d": {
+          "snowfall_in": 0.0,
+          "high_f": 48.6,
+          "low_f": 22.3
+        }
+      },
+      "status": "ok"
     },
     "trial-lake": {
-      "status": "pending"
+      "station": {
+        "name": "Trial Lake",
+        "triplet": "828:ut:SNTL",
+        "elevation_ft": 9970
+      },
+      "as_of": "2026-12-01 17:00",
+      "current_snow_depth_in": 13.0,
+      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 28.9,
+          "low_f": 23.7
+        },
+        "last_24h": {
+          "snowfall_in": 1.0,
+          "high_f": 28.9,
+          "low_f": 19.2,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 1.0,
+          "high_f": 30.9,
+          "low_f": 19.2
+        },
+        "last_7d": {
+          "snowfall_in": 3.0,
+          "high_f": 40.8,
+          "low_f": 4.8
+        }
+      },
+      "status": "ok"
     },
     "togwotee-pass": {
-      "status": "pending"
+      "station": {
+        "name": "Togwotee Pass",
+        "triplet": "822:wy:SNTL",
+        "elevation_ft": 9590
+      },
+      "as_of": "2026-12-01 17:00",
+      "current_snow_depth_in": 24.0,
+      "current_snow_depth_as_of": "2026-12-01 17:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 29.3,
+          "low_f": 20.3
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 29.3,
+          "low_f": 18.3,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 1.0,
+          "high_f": 29.3,
+          "low_f": 18.3
+        },
+        "last_7d": {
+          "snowfall_in": 11.0,
+          "high_f": 37.4,
+          "low_f": 5.0
+        }
+      },
+      "status": "ok"
     }
   },
   "station_order": [
     "tony-grove",
     "chalk-creek-1",
+    "farmington",
     "snowbird",
     "trial-lake",
     "togwotee-pass"
   ],
-  "fetched_at_utc": null
+  "fetched_at_utc": "2026-12-02T01:45:37Z"
 }

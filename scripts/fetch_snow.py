@@ -4,7 +4,7 @@ Fetches hourly SNOTEL data for one or more stations and computes, per station:
   - snowfall totals over the last 12h / 24h / 48h / 7 days (change in snow depth)
   - high / low observed air temperature over each of those windows
   - current total snow depth
-  - snow density (%) for the last 24h only: change in snow water equivalent
+  - snow density (%) for the last 12h and 24h only: change in snow water equivalent
     divided by change in snow depth
 
 The "7 day" window uses the oldest data point the report returns (the report
@@ -33,6 +33,7 @@ STATIONS = [
     {"key": "midway-valley", "name": "Midway Valley", "triplet": "626:ut:SNTL", "elevation_ft": 9830},
     # "name" is the tab label; "snotel_name" (optional) is the official station name shown in the description.
     {"key": "bird-ranch", "name": "Bird Ranch", "snotel_name": "Blind Bull Sum", "triplet": "353:wy:SNTL", "elevation_ft": 8880},
+    {"key": "bear-river", "name": "Bear River RS", "triplet": "992:ut:SNTL", "elevation_ft": 8510},
     {"key": "grand-targhee", "name": "Grand Targhee", "triplet": "1082:wy:SNTL", "elevation_ft": 9260},
 ]
 
@@ -182,7 +183,7 @@ def fetch_station(station):
         current_swe, _ = latest_value(rows, "wteq")
 
         periods = {
-            "last_12h": period_stats(rows, latest_dt, 12, current_depth, current_swe),
+            "last_12h": period_stats(rows, latest_dt, 12, current_depth, current_swe, with_density=True),
             "last_24h": period_stats(rows, latest_dt, 24, current_depth, current_swe, with_density=True),
             "last_48h": period_stats(rows, latest_dt, 48, current_depth, current_swe),
             "last_7d": period_stats(rows, latest_dt, 24 * 7, current_depth, current_swe),

@@ -6,13 +6,13 @@
         "triplet": "823:ut:SNTL",
         "elevation_ft": 8450
       },
-      "as_of": "2026-12-03 04:00",
+      "as_of": "2026-12-03 05:00",
       "current_snow_depth_in": 17.0,
-      "current_snow_depth_as_of": "2026-12-03 04:00",
+      "current_snow_depth_as_of": "2026-12-03 05:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
-          "high_f": 35.1,
+          "high_f": 34.3,
           "low_f": 28.4
         },
         "last_24h": {
@@ -40,9 +40,9 @@
         "triplet": "392:ut:SNTL",
         "elevation_ft": 9160
       },
-      "as_of": "2026-12-03 04:00",
+      "as_of": "2026-12-03 05:00",
       "current_snow_depth_in": 11.0,
-      "current_snow_depth_as_of": "2026-12-03 04:00",
+      "current_snow_depth_as_of": "2026-12-03 05:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
@@ -108,25 +108,25 @@
         "triplet": "766:ut:SNTL",
         "elevation_ft": 9170
       },
-      "as_of": "2026-12-03 04:00",
+      "as_of": "2026-12-03 05:00",
       "current_snow_depth_in": 22.0,
-      "current_snow_depth_as_of": "2026-12-03 04:00",
+      "current_snow_depth_as_of": "2026-12-03 05:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
-          "high_f": 33.4,
-          "low_f": 30.0
+          "high_f": 32.9,
+          "low_f": 29.8
         },
         "last_24h": {
           "snowfall_in": 0.0,
           "high_f": 37.0,
-          "low_f": 30.0,
+          "low_f": 29.8,
           "snow_density_pct": null
         },
         "last_48h": {
           "snowfall_in": 0.0,
           "high_f": 37.8,
-          "low_f": 30.0
+          "low_f": 29.8
         },
         "last_7d": {
           "snowfall_in": 0.0,
@@ -142,13 +142,13 @@
         "triplet": "828:ut:SNTL",
         "elevation_ft": 9970
       },
-      "as_of": "2026-12-03 04:00",
+      "as_of": "2026-12-03 05:00",
       "current_snow_depth_in": 12.0,
-      "current_snow_depth_as_of": "2026-12-03 04:00",
+      "current_snow_depth_as_of": "2026-12-03 05:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
-          "high_f": 29.8,
+          "high_f": 28.8,
           "low_f": 20.8
         },
         "last_24h": {
@@ -176,9 +176,9 @@
         "triplet": "822:wy:SNTL",
         "elevation_ft": 9590
       },
-      "as_of": "2026-12-03 04:00",
+      "as_of": "2026-12-03 05:00",
       "current_snow_depth_in": 24.0,
-      "current_snow_depth_as_of": "2026-12-03 04:00",
+      "current_snow_depth_as_of": "2026-12-03 05:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
@@ -197,7 +197,7 @@
           "low_f": 16.3
         },
         "last_7d": {
-          "snowfall_in": 12.0,
+          "snowfall_in": 11.0,
           "high_f": 31.3,
           "low_f": 5.0
         }
@@ -210,30 +210,30 @@
         "triplet": "626:ut:SNTL",
         "elevation_ft": 9830
       },
-      "as_of": "2026-12-03 04:00",
+      "as_of": "2026-12-03 05:00",
       "current_snow_depth_in": 33.0,
-      "current_snow_depth_as_of": "2026-12-03 04:00",
+      "current_snow_depth_as_of": "2026-12-03 05:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
-          "high_f": 28.8,
-          "low_f": 21.4
+          "high_f": 27.9,
+          "low_f": 19.6
         },
         "last_24h": {
           "snowfall_in": 1.0,
           "high_f": 31.1,
-          "low_f": 21.4,
+          "low_f": 19.6,
           "snow_density_pct": 20.0
         },
         "last_48h": {
           "snowfall_in": 2.0,
           "high_f": 33.4,
-          "low_f": 21.4
+          "low_f": 19.6
         },
         "last_7d": {
           "snowfall_in": 0.0,
           "high_f": 46.9,
-          "low_f": 19.9
+          "low_f": 19.6
         }
       },
       "status": "ok"
@@ -245,13 +245,13 @@
         "elevation_ft": 8880,
         "snotel_name": "Blind Bull Sum"
       },
-      "as_of": "2026-12-03 04:00",
-      "current_snow_depth_in": 23.0,
-      "current_snow_depth_as_of": "2026-12-03 04:00",
+      "as_of": "2026-12-03 05:00",
+      "current_snow_depth_in": 22.0,
+      "current_snow_depth_as_of": "2026-12-03 05:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
-          "high_f": 29.3,
+          "high_f": 28.0,
           "low_f": 21.7
         },
         "last_24h": {
@@ -266,7 +266,7 @@
           "low_f": 21.7
         },
         "last_7d": {
-          "snowfall_in": 15.0,
+          "snowfall_in": 14.0,
           "high_f": 32.9,
           "low_f": 6.8
         }
@@ -279,13 +279,13 @@
         "triplet": "1082:wy:SNTL",
         "elevation_ft": 9260
       },
-      "as_of": "2026-12-03 04:00",
+      "as_of": "2026-12-03 05:00",
       "current_snow_depth_in": 38.0,
-      "current_snow_depth_as_of": "2026-12-03 04:00",
+      "current_snow_depth_as_of": "2026-12-03 05:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0.0,
-          "high_f": 28.6,
+          "high_f": 27.7,
           "low_f": 20.1
         },
         "last_24h": {
@@ -295,7 +295,7 @@
           "snow_density_pct": null
         },
         "last_48h": {
-          "snowfall_in": 1.0,
+          "snowfall_in": 2.0,
           "high_f": 31.6,
           "low_f": 20.1
         },
@@ -319,5 +319,5 @@
     "bird-ranch",
     "grand-targhee"
   ],
-  "fetched_at_utc": "2026-12-03T12:46:45Z"
+  "fetched_at_utc": "2026-12-03T13:28:52Z"
 }

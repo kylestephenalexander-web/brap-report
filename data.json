@@ -1,34 +1,95 @@
 {
   "stations": {
     "tony-grove": {
-      "status": "pending"
+      "station": {
+        "name": "Tony Grove Lake",
+        "triplet": "823:ut:SNTL",
+        "elevation_ft": 8450
+      },
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     "chalk-creek-1": {
-      "status": "pending"
+      "station": {
+        "name": "Chalk Creek #1",
+        "triplet": "392:ut:SNTL",
+        "elevation_ft": 9160
+      },
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     "farmington": {
-      "status": "pending"
+      "station": {
+        "name": "Farmington",
+        "triplet": "474:ut:SNTL",
+        "elevation_ft": 7920
+      },
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     "snowbird": {
-      "status": "pending"
+      "station": {
+        "name": "Snowbird",
+        "triplet": "766:ut:SNTL",
+        "elevation_ft": 9170
+      },
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     "trial-lake": {
-      "status": "pending"
+      "station": {
+        "name": "Trial Lake",
+        "triplet": "828:ut:SNTL",
+        "elevation_ft": 9970
+      },
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     "togwotee-pass": {
-      "status": "pending"
+      "station": {
+        "name": "Togwotee Pass",
+        "triplet": "822:wy:SNTL",
+        "elevation_ft": 9590
+      },
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     "midway-valley": {
-      "status": "pending"
+      "station": {
+        "name": "Midway Valley",
+        "triplet": "626:ut:SNTL",
+        "elevation_ft": 9830
+      },
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     "bird-ranch": {
-      "status": "pending"
+      "station": {
+        "name": "Bird Ranch",
+        "triplet": "353:wy:SNTL",
+        "elevation_ft": 8880,
+        "snotel_name": "Blind Bull Sum"
+      },
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     "bear-river": {
-      "status": "pending"
+      "station": {
+        "name": "Bear River RS",
+        "triplet": "992:ut:SNTL",
+        "elevation_ft": 8510
+      },
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     "grand-targhee": {
-      "status": "pending"
+      "station": {
+        "name": "Grand Targhee",
+        "triplet": "1082:wy:SNTL",
+        "elevation_ft": 9260
+      },
+      "status": "error",
+      "error": "<urlopen error timed out>"
     }
   },
   "station_order": [
@@ -43,5 +104,5 @@
     "bear-river",
     "grand-targhee"
   ],
-  "fetched_at_utc": null
+  "fetched_at_utc": "2026-12-03T18:21:57Z"
 }

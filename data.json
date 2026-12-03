@@ -6,8 +6,34 @@
         "triplet": "823:ut:SNTL",
         "elevation_ft": 8450
       },
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "as_of": "2026-12-03 10:00",
+      "current_snow_depth_in": 16.0,
+      "current_snow_depth_as_of": "2026-12-03 10:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 31.6,
+          "low_f": 28.4,
+          "snow_density_pct": null
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 41.7,
+          "low_f": 28.4,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 0.0,
+          "high_f": 41.7,
+          "low_f": 28.4
+        },
+        "last_7d": {
+          "snowfall_in": 4.0,
+          "high_f": 41.7,
+          "low_f": 16.5
+        }
+      },
+      "status": "ok"
     },
     "chalk-creek-1": {
       "station": {
@@ -15,8 +41,34 @@
         "triplet": "392:ut:SNTL",
         "elevation_ft": 9160
       },
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "as_of": "2026-12-03 10:00",
+      "current_snow_depth_in": 11.0,
+      "current_snow_depth_as_of": "2026-12-03 10:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 31.1,
+          "low_f": 28.8,
+          "snow_density_pct": null
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 39.9,
+          "low_f": 28.8,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 0.0,
+          "high_f": 39.9,
+          "low_f": 28.8
+        },
+        "last_7d": {
+          "snowfall_in": 2.0,
+          "high_f": 44.2,
+          "low_f": 15.6
+        }
+      },
+      "status": "ok"
     },
     "farmington": {
       "station": {
@@ -24,8 +76,34 @@
         "triplet": "474:ut:SNTL",
         "elevation_ft": 7920
       },
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "as_of": "2026-12-03 09:00",
+      "current_snow_depth_in": 14.0,
+      "current_snow_depth_as_of": "2026-12-03 09:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 32.9,
+          "low_f": 28.4,
+          "snow_density_pct": null
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 42.1,
+          "low_f": 28.4,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 0.0,
+          "high_f": 42.1,
+          "low_f": 28.4
+        },
+        "last_7d": {
+          "snowfall_in": 0.0,
+          "high_f": 42.1,
+          "low_f": 17.2
+        }
+      },
+      "status": "ok"
     },
     "snowbird": {
       "station": {
@@ -33,8 +111,34 @@
         "triplet": "766:ut:SNTL",
         "elevation_ft": 9170
       },
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "as_of": "2026-12-03 10:00",
+      "current_snow_depth_in": 21.0,
+      "current_snow_depth_as_of": "2026-12-03 10:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 35.8,
+          "low_f": 28.6,
+          "snow_density_pct": null
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 36.5,
+          "low_f": 28.6,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 0.0,
+          "high_f": 37.8,
+          "low_f": 28.6
+        },
+        "last_7d": {
+          "snowfall_in": 0.0,
+          "high_f": 46.4,
+          "low_f": 22.3
+        }
+      },
+      "status": "ok"
     },
     "trial-lake": {
       "station": {
@@ -42,8 +146,34 @@
         "triplet": "828:ut:SNTL",
         "elevation_ft": 9970
       },
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "as_of": "2026-12-03 10:00",
+      "current_snow_depth_in": 12.0,
+      "current_snow_depth_as_of": "2026-12-03 10:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 27.1,
+          "low_f": 17.8,
+          "snow_density_pct": null
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 33.1,
+          "low_f": 17.8,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 0.0,
+          "high_f": 33.1,
+          "low_f": 17.8
+        },
+        "last_7d": {
+          "snowfall_in": 2.0,
+          "high_f": 40.8,
+          "low_f": 4.8
+        }
+      },
+      "status": "ok"
     },
     "togwotee-pass": {
       "station": {
@@ -51,8 +181,34 @@
         "triplet": "822:wy:SNTL",
         "elevation_ft": 9590
       },
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "as_of": "2026-12-03 10:00",
+      "current_snow_depth_in": 24.0,
+      "current_snow_depth_as_of": "2026-12-03 10:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 22.5,
+          "low_f": 16.3,
+          "snow_density_pct": null
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 30.6,
+          "low_f": 16.3,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 0.0,
+          "high_f": 30.6,
+          "low_f": 16.3
+        },
+        "last_7d": {
+          "snowfall_in": 12.0,
+          "high_f": 31.3,
+          "low_f": 5.0
+        }
+      },
+      "status": "ok"
     },
     "midway-valley": {
       "station": {
@@ -60,8 +216,34 @@
         "triplet": "626:ut:SNTL",
         "elevation_ft": 9830
       },
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "as_of": "2026-12-03 10:00",
+      "current_snow_depth_in": 33.0,
+      "current_snow_depth_as_of": "2026-12-03 10:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 31.3,
+          "low_f": 16.3,
+          "snow_density_pct": null
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 31.3,
+          "low_f": 16.3,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 2.0,
+          "high_f": 33.4,
+          "low_f": 16.3
+        },
+        "last_7d": {
+          "snowfall_in": 0.0,
+          "high_f": 46.9,
+          "low_f": 16.3
+        }
+      },
+      "status": "ok"
     },
     "bird-ranch": {
       "station": {
@@ -70,8 +252,34 @@
         "elevation_ft": 8880,
         "snotel_name": "Blind Bull Sum"
       },
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "as_of": "2026-12-03 10:00",
+      "current_snow_depth_in": 22.0,
+      "current_snow_depth_as_of": "2026-12-03 10:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 29.8,
+          "low_f": 21.7,
+          "snow_density_pct": null
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 32.9,
+          "low_f": 21.7,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 0.0,
+          "high_f": 32.9,
+          "low_f": 21.7
+        },
+        "last_7d": {
+          "snowfall_in": 14.0,
+          "high_f": 32.9,
+          "low_f": 6.8
+        }
+      },
+      "status": "ok"
     },
     "bear-river": {
       "station": {
@@ -79,8 +287,34 @@
         "triplet": "992:ut:SNTL",
         "elevation_ft": 8510
       },
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "as_of": "2026-12-03 10:00",
+      "current_snow_depth_in": 4.0,
+      "current_snow_depth_as_of": "2026-12-03 10:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 34.2,
+          "low_f": 23.0,
+          "snow_density_pct": null
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 43.5,
+          "low_f": 23.0,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 0.0,
+          "high_f": 43.5,
+          "low_f": 23.0
+        },
+        "last_7d": {
+          "snowfall_in": 0.0,
+          "high_f": 47.1,
+          "low_f": 4.1
+        }
+      },
+      "status": "ok"
     },
     "grand-targhee": {
       "station": {
@@ -88,8 +322,34 @@
         "triplet": "1082:wy:SNTL",
         "elevation_ft": 9260
       },
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "as_of": "2026-12-03 10:00",
+      "current_snow_depth_in": 37.0,
+      "current_snow_depth_as_of": "2026-12-03 10:00",
+      "periods": {
+        "last_12h": {
+          "snowfall_in": 0.0,
+          "high_f": 25.9,
+          "low_f": 20.1,
+          "snow_density_pct": null
+        },
+        "last_24h": {
+          "snowfall_in": 0.0,
+          "high_f": 31.6,
+          "low_f": 20.1,
+          "snow_density_pct": null
+        },
+        "last_48h": {
+          "snowfall_in": 1.0,
+          "high_f": 31.6,
+          "low_f": 20.1
+        },
+        "last_7d": {
+          "snowfall_in": 17.0,
+          "high_f": 31.6,
+          "low_f": 9.7
+        }
+      },
+      "status": "ok"
     }
   },
   "station_order": [
@@ -104,5 +364,5 @@
     "bear-river",
     "grand-targhee"
   ],
-  "fetched_at_utc": "2026-12-03T18:21:57Z"
+  "fetched_at_utc": "2026-12-03T18:31:43Z"
 }

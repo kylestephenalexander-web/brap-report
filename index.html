@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brap Report — Snow Reports</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night: #10202e;
+    --night-deep: #0a161f;
+    --frost: #eef4f6;
+    --frost-dim: #b9cbd4;
+    --ice: #7cd4e8;
+    --ember: #e8794f;
+    --line: rgba(238,244,246,0.12);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:
+      radial-gradient(ellipse 900px 500px at 15% -10%, rgba(124,212,232,0.10), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 100% 0%, rgba(232,121,79,0.08), transparent 55%),
+      var(--night);
+    color:var(--frost);
+    font-family:'Archivo', -apple-system, sans-serif;
+    line-height:1.5;
+    min-height:100vh;
+  }
+  .wrap{max-width:900px;margin:0 auto;padding:0 24px;}
+
+  header.top{padding:56px 0 32px;border-bottom:1px solid var(--line);}
+  .logo{display:inline-block;margin:0;line-height:1;text-decoration:none;}
+  .logo-plate{
+    display:inline-flex;align-items:stretch;gap:0;
+    transform:skewX(-14deg);
+    filter:drop-shadow(0 6px 0 rgba(0,0,0,0.35));
+  }
+  .logo-brap,.logo-report{
+    font-family:'Archivo Expanded','Archivo',sans-serif;
+    font-weight:800;
+    text-transform:uppercase;
+    display:flex;align-items:center;
+  }
+  .logo-brap{
+    font-size:clamp(2.6rem,8vw,4.4rem);
+    letter-spacing:0.01em;
+    color:#fff;
+    background:linear-gradient(180deg,#f0593b 0%,#c8321f 100%);
+    padding:6px 22px 6px 26px;
+    clip-path:polygon(0 0,100% 0,100% 72%,94% 100%,0 100%);
+  }
+  .logo-report{
+    font-size:clamp(1.5rem,4.6vw,2.5rem);
+    letter-spacing:0.14em;
+    color:var(--night-deep);
+    background:linear-gradient(180deg,#ffffff 0%,#cfe3ea 100%);
+    padding:6px 22px 6px 20px;
+    margin-left:-6px;
+    clip-path:polygon(6% 0,100% 0,100% 100%,0 100%,0 28%);
+  }
+  .logo-stripes{display:flex;flex-direction:column;gap:5px;margin:12px 0 0 6px;width:min(100%,420px);transform:skewX(-14deg);}
+  .logo-stripes i{display:block;height:4px;}
+  .logo-stripes i:nth-child(1){background:var(--ember);width:100%;}
+  .logo-stripes i:nth-child(2){background:var(--frost);width:78%;}
+  .logo-stripes i:nth-child(3){background:var(--ice);width:56%;}
+  .station-line{margin-top:18px;color:var(--frost-dim);font-size:1.02rem;max-width:56ch;}
+  .station-line strong{color:var(--frost);font-weight:600;}
+
+  nav.tabs{
+    display:flex;
+    gap:6px;
+    padding:24px 0 0;
+    flex-wrap:wrap;
+  }
+  nav.tabs button{
+    font-family:'Archivo', sans-serif;
+    font-weight:600;
+    font-size:0.92rem;
+    color:var(--frost-dim);
+    background:transparent;
+    border:1px solid var(--line);
+    border-bottom:none;
+    padding:10px 18px;
+    border-radius:6px 6px 0 0;
+    cursor:pointer;
+  }
+  nav.tabs button.active{
+    color:var(--frost);
+    background:var(--night-deep);
+    border-color:var(--line);
+  }
+  nav.tabs button:hover:not(.active){color:var(--frost);}
+
+  .depth-strip{
+    display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+    margin-top:18px;padding:14px 18px;
+    background:var(--night-deep);border:1px solid var(--line);
+  }
+  .depth-strip .depth-title{font-size:0.82rem;font-weight:600;color:var(--ice);}
+  #depth-figure{
+    font-family:'Archivo Expanded', sans-serif;font-weight:800;font-size:1.7rem;line-height:1;color:var(--frost);
+  }
+  #depth-figure sup{font-size:0.5em;font-weight:600;color:var(--frost-dim);margin-left:4px;top:-0.5em;}
+  .depth-strip .depth-sub{font-size:0.82rem;color:var(--frost-dim);}
+
+  .conditions-note{
+    margin:24px 0 0;
+    padding:14px 18px;
+    background:rgba(232,121,79,0.08);
+    border-left:3px solid var(--ember);
+    border-radius:2px;
+    font-size:0.92rem;
+    color:var(--frost-dim);
+    display:none;
+  }
+  .conditions-note.show{display:block;}
+  .conditions-note strong{color:var(--frost);}
+  .conditions-note.error{background:rgba(232,121,79,0.14);border-left-color:#c9553a;}
+
+  section.periods{padding:44px 0 8px;}
+  .periods h2{
+    font-family:'Archivo Expanded', sans-serif;
+    font-weight:700;
+    font-size:1.3rem;
+    margin:0 0 22px;
+    color:var(--frost);
+  }
+  .period-grid{display:grid;grid-template-columns:repeat(2, 1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  .period-card{background:var(--night-deep);padding:26px 22px;display:flex;flex-direction:column;gap:16px;}
+  .period-name{font-size:0.82rem;font-weight:600;color:var(--ice);}
+  .period-card.major{padding:30px 24px;border-top:3px solid var(--ice);}
+  .period-card.major .period-name{font-size:0.95rem;text-transform:uppercase;letter-spacing:0.06em;}
+  .period-card.major .snow-amount{font-size:clamp(3.2rem,9vw,4.6rem);color:var(--ice);}
+  .period-card.major .snow-amount .unit{font-size:1.4rem;}
+  .period-card.minor{padding:18px 22px;gap:12px;}
+  .period-card.minor .snow-amount{font-size:1.9rem;}
+  .period-card.minor .snow-amount .unit{font-size:0.95rem;}
+  .snow-amount{font-family:'Archivo Expanded', sans-serif;font-weight:800;font-size:2.6rem;color:var(--frost);line-height:1;}
+  .snow-amount .unit{font-size:1.1rem;font-weight:600;color:var(--frost-dim);margin-left:3px;}
+  .temp-row{display:flex;gap:18px;border-top:1px solid var(--line);padding-top:14px;}
+  .temp-item .t-label{font-size:0.72rem;color:var(--frost-dim);}
+  .temp-item .t-value{font-size:1.15rem;font-weight:600;margin-top:2px;}
+  .t-value.high{color:var(--ember);}
+  .t-value.low{color:var(--ice);}
+  .density-row{border-top:1px solid var(--line);padding-top:14px;}
+  .density-row .t-label{font-size:0.72rem;color:var(--frost-dim);}
+  .density-row .d-value{font-size:1.15rem;font-weight:600;margin-top:2px;color:var(--frost);}
+
+  section.detail{padding:40px 0 56px;border-top:1px solid var(--line);}
+  .detail h2{font-family:'Archivo Expanded', sans-serif;font-weight:700;font-size:1.3rem;margin:0 0 18px;}
+  table.readings{width:100%;border-collapse:collapse;font-size:0.92rem;}
+  table.readings caption{text-align:left;color:var(--frost-dim);font-size:0.85rem;margin-bottom:12px;}
+  table.readings th, table.readings td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);}
+  table.readings th{color:var(--frost-dim);font-weight:600;font-size:0.82rem;}
+  table.readings td{color:var(--frost);}
+  table.readings tr:last-child td{border-bottom:none;}
+
+  footer{padding:32px 0 56px;border-top:1px solid var(--line);color:var(--frost-dim);font-size:0.85rem;}
+  footer a{color:var(--ice);}
+
+  .skeleton{opacity:0.4;}
+
+
+  .view-title{font-family:'Archivo Expanded', sans-serif;font-weight:700;font-size:1.3rem;margin:0 0 8px;}
+  .view-sub{color:var(--frost-dim);font-size:0.92rem;margin:0 0 22px;max-width:62ch;}
+  section.overview,section.plumes{padding:44px 0 40px;}
+  table.overview-table{width:100%;border-collapse:collapse;font-size:0.95rem;}
+  table.overview-table th,table.overview-table td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);}
+  table.overview-table th{color:var(--frost);font-weight:700;font-size:0.9rem;text-transform:uppercase;letter-spacing:0.06em;background:rgba(124,212,232,0.10);border-bottom:2px solid var(--ice);}
+  table.overview-table td.num{font-family:'Archivo Expanded', sans-serif;font-weight:700;font-size:1.1rem;}
+  table.overview-table td.num.hot{color:var(--ice);}
+  table.overview-table td.num.zero{color:var(--frost-dim);font-weight:600;}
+  table.overview-table .elev{display:block;font-size:0.75rem;color:var(--frost-dim);font-weight:400;}
+  table.overview-table button.link{background:none;border:none;color:var(--frost);font:inherit;font-weight:600;cursor:pointer;padding:0;text-align:left;}
+  table.overview-table button.link:hover{color:var(--ice);text-decoration:underline;}
+  .plume-card{background:var(--night-deep);border:1px solid var(--line);margin-bottom:22px;}
+  .plume-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line);}
+  .plume-head h3{margin:0;font-family:'Archivo Expanded', sans-serif;font-size:1.05rem;}
+  .plume-head a{color:var(--ice);font-size:0.88rem;}
+  .plume-card iframe{display:block;width:100%;height:720px;border:0;background:#fff;}
+  .plume-missing{padding:22px 18px;color:var(--frost-dim);font-size:0.92rem;}
+  .plume-img-wrap{background:#fff;}
+  .plume-img{display:block;width:100%;height:auto;}
+  .plume-cap{padding:10px 18px;color:var(--frost-dim);font-size:0.82rem;}
+
+  .dump-banner{
+    position:relative;margin:40px 0 0;padding:34px 34px 30px 30px;
+    background:linear-gradient(100deg,#050608 0%,#14090a 55%,#2a0b08 100%);
+    color:#fff;display:flex;gap:22px;align-items:center;flex-wrap:wrap;
+    clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,26px 100%,0 calc(100% - 26px));
+    box-shadow:inset 0 0 0 2px #ff3b1f;
+    animation:dumpPulse 2.4s ease-in-out infinite;
+  }
+  .dump-banner::before,.dump-banner::after{
+    content:"";position:absolute;left:0;right:0;height:10px;
+    background:repeating-linear-gradient(120deg,#ff3b1f 0 14px,#050608 14px 28px);
+  }
+  .dump-banner::before{top:0;}
+  .dump-banner::after{bottom:0;}
+  .dump-banner .dump-mark{width:84px;height:84px;color:#ff3b1f;flex:none;filter:drop-shadow(0 0 10px rgba(255,59,31,0.65));}
+  .dump-banner .dump-text{display:flex;flex-direction:column;gap:6px;}
+  .dump-banner .dump-kicker{
+    font-weight:700;font-size:0.78rem;letter-spacing:0.32em;text-transform:uppercase;color:#ff9a7a;
+  }
+  .dump-banner .dump-title{
+    font-family:'Archivo Expanded','Archivo',sans-serif;font-weight:800;text-transform:uppercase;
+    font-size:clamp(2.3rem,9.5vw,4.8rem);line-height:0.92;letter-spacing:-0.01em;color:#fff;
+    transform:skewX(-12deg);transform-origin:left bottom;
+    text-shadow:4px 4px 0 #e0201b,8px 8px 0 #7a0c0a;
+  }
+  .dump-banner .dump-list{flex:1 1 240px;font-size:0.95rem;color:#f3e9e6;text-transform:uppercase;letter-spacing:0.04em;font-weight:600;}
+  .dump-banner .dump-list div{padding:4px 0;border-bottom:1px solid rgba(255,59,31,0.35);}
+  .dump-banner .dump-list div:last-child{border-bottom:none;}
+  .dump-banner .dump-list strong{color:#ff6a45;}
+  @keyframes dumpPulse{
+    0%,100%{box-shadow:inset 0 0 0 2px #ff3b1f,0 0 0 rgba(255,59,31,0);}
+    50%{box-shadow:inset 0 0 0 2px #ff6a45,0 0 28px rgba(255,59,31,0.45);}
+  }
+  @media (prefers-reduced-motion:reduce){.dump-banner{animation:none;}}
+  @media (max-width:640px){.dump-banner{padding:30px 16px 26px;gap:12px;}.dump-banner .dump-mark{width:48px;height:48px;}.dump-banner .dump-title{font-size:clamp(1.7rem,8.5vw,2.4rem);}.dump-banner .dump-kicker{font-size:0.66rem;letter-spacing:0.24em;}}
+  .dump-tag{display:inline-block;width:22px;height:22px;color:#ff3b1f;vertical-align:-4px;margin-right:6px;}
+  table.overview-table td.num.dump{color:#ff5a36;text-shadow:0 0 12px rgba(255,59,31,0.35);}
+  [hidden]{display:none !important;}
+
+
+  @media (max-width:640px){
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <h1 class="logo" aria-label="Brap Report">
+      <span class="logo-plate" aria-hidden="true"><span class="logo-brap">Brap</span><span class="logo-report">Report</span></span>
+      <span class="logo-stripes" aria-hidden="true"><i></i><i></i><i></i></span>
+    </h1>
+    <p class="station-line" id="station-desc">Live snow conditions for backcountry riders in northern Utah, sourced from USDA NRCS SNOTEL stations.</p>
+    <nav class="tabs" id="tabs"></nav>
+  </header>
+
+
+  <div id="overview-view" hidden>
+    <div class="dump-banner" id="dump-banner" role="status" hidden></div>
+    <section class="overview">
+      <h2 class="view-title">Snowfall overview</h2>
+      <p class="view-sub">New snow at every SNOTEL station, measured as the change in snow depth over each window. Tap a station name for its full report.</p>
+      <table class="overview-table">
+        <thead><tr><th>Station</th><th>12 hr</th><th>24 hr</th><th>48 hr</th><th>7 day</th><th>Snow depth</th></tr></thead>
+        <tbody id="overview-body"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <div id="plumes-view" hidden>
+    <section class="plumes">
+      <h2 class="view-title">Snow plumes</h2>
+      <p class="view-sub">GEFS ensemble accumulated snowfall forecasts from the University of Utah. Each thin line is one ensemble member, so a wide spread means low confidence.</p>
+      <div id="plume-list"></div>
+    </section>
+  </div>
+
+  <div id="station-view" hidden>
+  <p class="conditions-note" id="note"></p>
+
+  <section class="periods">
+    <h2>Snowfall by period</h2>
+    <div class="period-grid">
+      <div class="period-card major">
+        <div class="period-name">Last 12 hours</div>
+        <div class="snow-amount skeleton" id="snow-12h">–<span class="unit">in</span></div>
+        <div class="temp-row">
+          <div class="temp-item"><div class="t-label">High</div><div class="t-value high" id="high-12h">–</div></div>
+          <div class="temp-item"><div class="t-label">Low</div><div class="t-value low" id="low-12h">–</div></div>
+        </div>
+        <div class="density-row">
+          <div class="t-label">Snow density</div>
+          <div class="d-value" id="density-12h">–</div>
+        </div>
+      </div>
+      <div class="period-card major">
+        <div class="period-name">Last 24 hours</div>
+        <div class="snow-amount skeleton" id="snow-24h">–<span class="unit">in</span></div>
+        <div class="temp-row">
+          <div class="temp-item"><div class="t-label">High</div><div class="t-value high" id="high-24h">–</div></div>
+          <div class="temp-item"><div class="t-label">Low</div><div class="t-value low" id="low-24h">–</div></div>
+        </div>
+        <div class="density-row">
+          <div class="t-label">Snow density</div>
+          <div class="d-value" id="density-24h">–</div>
+        </div>
+      </div>
+      <div class="period-card minor">
+        <div class="period-name">Last 48 hours</div>
+        <div class="snow-amount skeleton" id="snow-48h">–<span class="unit">in</span></div>
+        <div class="temp-row">
+          <div class="temp-item"><div class="t-label">High</div><div class="t-value high" id="high-48h">–</div></div>
+          <div class="temp-item"><div class="t-label">Low</div><div class="t-value low" id="low-48h">–</div></div>
+        </div>
+      </div>
+      <div class="period-card minor">
+        <div class="period-name">Last 7 days</div>
+        <div class="snow-amount skeleton" id="snow-7d">–<span class="unit">in</span></div>
+        <div class="temp-row">
+          <div class="temp-item"><div class="t-label">High</div><div class="t-value high" id="high-7d">–</div></div>
+          <div class="temp-item"><div class="t-label">Low</div><div class="t-value low" id="low-7d">–</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="depth-strip">
+      <div class="depth-title" id="depth-label">Current snow depth</div>
+      <div id="depth-figure" class="skeleton">–<sup>in</sup></div>
+      <div class="depth-sub" id="depth-caption">Loading latest reading…</div>
+    </div>
+  </section>
+
+  <section class="detail">
+    <h2>Summary table</h2>
+    <table class="readings">
+      <caption>Snowfall = change in recorded snow depth over the period (floored at 0 when depth declined due to melt/settling). Snow density = change in snow water equivalent divided by change in snow depth over the last 12 and 24 hours, shown as a percent; it only appears when both rose, and depth is reported in whole inches, so treat it as approximate. Temperatures are observed air temperature at the station.</caption>
+      <thead>
+        <tr><th>Period</th><th>Snowfall</th><th>High temp</th><th>Low temp</th><th>Snow density</th><th>Total snow depth</th></tr>
+      </thead>
+      <tbody id="table-body">
+        <tr><td>Last 12 hours</td><td id="t-snow-12h">–</td><td id="t-high-12h">–</td><td id="t-low-12h">–</td><td id="t-density-12h">–</td><td id="t-depth-12h">–</td></tr>
+        <tr><td>Last 24 hours</td><td id="t-snow-24h">–</td><td id="t-high-24h">–</td><td id="t-low-24h">–</td><td id="t-density-24h">–</td><td id="t-depth-24h">–</td></tr>
+        <tr><td>Last 48 hours</td><td id="t-snow-48h">–</td><td id="t-high-48h">–</td><td id="t-low-48h">–</td><td>–</td><td id="t-depth-48h">–</td></tr>
+        <tr><td>Last 7 days</td><td id="t-snow-7d">–</td><td id="t-high-7d">–</td><td id="t-low-7d">–</td><td>–</td><td id="t-depth-7d">–</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  </div>
+
+  <footer id="footer-text">
+    Data: USDA NRCS National Water and Climate Center Report Generator. Provisional data, subject to revision. Refreshed automatically about once an hour.
+  </footer>
+
+</div>
+
+<script>
+let SITE_DATA = null;
+let CURRENT_KEY = null;
+
+async function loadData(){
+  const noteEl = document.getElementById('note');
+  try {
+    const res = await fetch('./data.json', {cache: 'no-store'});
+    if (!res.ok) throw new Error('data.json request failed: ' + res.status);
+    SITE_DATA = await res.json();
+
+    const order = SITE_DATA.station_order || Object.keys(SITE_DATA.stations || {});
+    if (!order.length) throw new Error('No stations configured');
+
+    buildTabs(order);
+    selectOverview();
+
+  } catch (err) {
+    noteEl.textContent = 'Couldn\'t load the latest reading right now (' + err.message + '). Try refreshing in a bit.';
+    noteEl.classList.add('show', 'error');
+    console.error(err);
+  }
+}
+
+function buildTabs(order){
+  const nav = document.getElementById('tabs');
+  nav.innerHTML = '';
+  const add = (id, label, fn) => {
+    const btn = document.createElement('button');
+    btn.textContent = label;
+    btn.id = 'tab-' + id;
+    btn.onclick = fn;
+    nav.appendChild(btn);
+  };
+  add('overview', 'Overview', selectOverview);
+  order.forEach(key => {
+    const st = SITE_DATA.stations[key];
+    add(key, (st && st.station && st.station.name) ? st.station.name : key, () => selectStation(key));
+  });
+  add('plumes', 'Plumes', selectPlumes);
+}
+
+function showView(name){
+  ['overview', 'plumes', 'station'].forEach(v => {
+    document.getElementById(v + '-view').hidden = (v !== name);
+  });
+}
+
+function fmtIn(v){
+  return (v === null || v === undefined) ? '–' : v + ' in';
+}
+
+
+// A "monster dump" is more than 10 in in 12 hr or 24 hr, or more than 14 in in 48 hr.
+const DUMP_RULES = [
+  { key: 'last_12h', label: '12 hr', over: 10 },
+  { key: 'last_24h', label: '24 hr', over: 10 },
+  { key: 'last_48h', label: '48 hr', over: 14 }
+];
+
+const DUMP_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0.5 22 5.5 10l2.6 2.4L12 1l3.2 9.2 2.4-2.6L23.5 22z"/><path fill="#fff" d="M12 1l-2.4 7 2 -1.2 1.1 3 1.6-2.6 1.1 1.1z"/><path d="M3 23.5l2-1.5 1.4 1.5 2-1.8 1.6 1.8 2.2-1.9 1.8 1.9 2-1.6 1.6 1.6 2.4-1.8 1.6 1.8V24H3z"/></svg>';
+
+function dumpHits(e){
+  if (!e || e.status !== 'ok' || !e.periods) return [];
+  return DUMP_RULES.filter(r => {
+    const v = e.periods[r.key] ? e.periods[r.key].snowfall_in : null;
+    return v !== null && v !== undefined && v > r.over;
+  });
+}
+
+function renderDumpBanner(order){
+  const el = document.getElementById('dump-banner');
+  const lines = [];
+  order.forEach(key => {
+    const e = SITE_DATA.stations[key];
+    const hits = dumpHits(e);
+    if (!hits.length) return;
+    const name = e.station && e.station.name ? e.station.name : key;
+    const parts = hits.map(r => e.periods[r.key].snowfall_in + ' in / ' + r.label);
+    lines.push('<div><strong>' + name + '</strong> — ' + parts.join(', ') + '</div>');
+  });
+  if (!lines.length) { el.hidden = true; el.innerHTML = ''; return; }
+  el.innerHTML =
+    '<span class="dump-mark">' + DUMP_SVG + '</span>' +
+    '<div class="dump-text"><span class="dump-kicker">Storm cycle alert</span><span class="dump-title">Monster Dump</span></div>' +
+    '<div class="dump-list">' + lines.join('') + '</div>';
+  el.hidden = false;
+}
+
+function selectOverview(){
+  CURRENT_KEY = 'overview';
+  setActiveTab('overview');
+  showView('overview');
+  document.getElementById('station-desc').textContent =
+    'Live snow conditions for backcountry riders in northern Utah, sourced from USDA NRCS SNOTEL stations.';
+
+  const order = SITE_DATA.station_order || Object.keys(SITE_DATA.stations || {});
+  const body = document.getElementById('overview-body');
+  body.innerHTML = '';
+  renderDumpBanner(order);
+  order.forEach(key => {
+    const e = SITE_DATA.stations[key] || {};
+    const ok = e.status === 'ok';
+    const name = e.station && e.station.name ? e.station.name : key;
+    const elev = e.station && e.station.elevation_ft ? e.station.elevation_ft.toLocaleString() + ' ft' : '';
+    const tr = document.createElement('tr');
+
+    const th = document.createElement('td');
+    const link = document.createElement('button');
+    link.className = 'link';
+    link.textContent = name;
+    link.onclick = () => selectStation(key);
+    const hits = dumpHits(e);
+    if (hits.length) {
+      const tag = document.createElement('span');
+      tag.className = 'dump-tag';
+      tag.title = 'Monster dump';
+      tag.setAttribute('aria-label', 'Monster dump');
+      tag.innerHTML = DUMP_SVG;
+      th.appendChild(tag);
+    }
+    th.appendChild(link);
+    if (elev) {
+      const sp = document.createElement('span');
+      sp.className = 'elev';
+      sp.textContent = elev;
+      th.appendChild(sp);
+    }
+    tr.appendChild(th);
+
+    ['last_12h', 'last_24h', 'last_48h', 'last_7d'].forEach(pk => {
+      const td = document.createElement('td');
+      const v = ok && e.periods && e.periods[pk] ? e.periods[pk].snowfall_in : null;
+      const isDump = hits.some(r => r.key === pk);
+      td.className = 'num' + (isDump ? ' dump' : (v >= 1 ? ' hot' : (v === 0 ? ' zero' : '')));
+      td.textContent = fmtIn(v);
+      tr.appendChild(td);
+    });
+
+    const dtd = document.createElement('td');
+    dtd.className = 'num';
+    dtd.textContent = ok ? fmtIn(e.current_snow_depth_in) : '–';
+    tr.appendChild(dtd);
+
+    body.appendChild(tr);
+  });
+
+  updateFooter();
+}
+
+// Each entry needs the station code the University of Utah uses (the r= value in the page URL).
+const PLUMES = [
+  { name: 'Alta-Collins', code: 'CLN' },
+  { name: 'Tony Grove', code: 'TGLU1' },
+  { name: 'Trial Lake', code: 'TRLU1' },
+  { name: 'Brian Head', code: 'BHEAD' },
+  { name: 'JHMR', code: 'JHRV' }
+];
+
+// 00Z and 12Z GEFS runs, newest first, skipping any run less than ~8 hours old (not processed yet).
+function runCandidates(count){
+  const p = n => String(n).padStart(2, '0');
+  const t = new Date(Date.now() - 8 * 3600 * 1000);
+  t.setUTCHours(t.getUTCHours() >= 12 ? 12 : 0, 0, 0, 0);
+  const out = [];
+  for (let i = 0; i < count; i++) {
+    const ymd = t.getUTCFullYear() + p(t.getUTCMonth() + 1) + p(t.getUTCDate());
+    out.push({ ymd: ymd, run: ymd + p(t.getUTCHours()) });
+    t.setUTCHours(t.getUTCHours() - 12);
+  }
+  return out;
+}
+
+function plumeImageUrl(code, c){
+  return 'https://weather.utah.edu/' + c.ymd + '/images/models/ensgefsds/ENSGEFSDSPL_' + code + c.run + 'F240.png';
+}
+
+function plumePageUrl(code, c){
+  return 'https://weather.utah.edu/index.php?runcode=' + c.run + '&t=ensgefsds&d=PL&r=' + code;
+}
+
+function selectPlumes(){
+  CURRENT_KEY = 'plumes';
+  setActiveTab('plumes');
+  showView('plumes');
+  document.getElementById('station-desc').textContent =
+    'Ensemble snowfall forecasts for the zones we watch.';
+
+  const list = document.getElementById('plume-list');
+  if (!list.dataset.built) {
+    const cands = runCandidates(4);
+    PLUMES.forEach(pl => {
+      const card = document.createElement('div');
+      card.className = 'plume-card';
+      const head = document.createElement('div');
+      head.className = 'plume-head';
+      const h3 = document.createElement('h3');
+      h3.textContent = pl.name;
+      head.appendChild(h3);
+      card.appendChild(head);
+
+      let idx = 0;
+      const page = document.createElement('a');
+      page.target = '_blank'; page.rel = 'noopener';
+      page.textContent = 'Open on weather.utah.edu ↗';
+      head.appendChild(page);
+
+      const wrap = document.createElement('div');
+      wrap.className = 'plume-img-wrap';
+      const img = document.createElement('img');
+      img.className = 'plume-img';
+      img.alt = pl.name + ' GEFS ensemble snowfall plume';
+      img.referrerPolicy = 'no-referrer';
+      const cap = document.createElement('div');
+      cap.className = 'plume-cap';
+
+      function load(){
+        const c = cands[idx];
+        img.src = plumeImageUrl(pl.code, c);
+        page.href = plumePageUrl(pl.code, c);
+        cap.textContent = 'GEFS run ' + c.run + 'Z';
+      }
+      img.onerror = () => {
+        if (idx < cands.length - 1) { idx++; load(); }
+        else {
+          img.style.display = 'none';
+          cap.textContent = 'Couldn\'t load the graph here. Use the link above to open it on weather.utah.edu.';
+        }
+      };
+      wrap.appendChild(img);
+      card.appendChild(wrap);
+      card.appendChild(cap);
+      load();
+      list.appendChild(card);
+    });
+    list.dataset.built = '1';
+  }
+  updateFooter();
+}
+
+function setActiveTab(key){
+  document.querySelectorAll('nav.tabs button').forEach(b => b.classList.remove('active'));
+  const btn = document.getElementById('tab-' + key);
+  if (btn) btn.classList.add('active');
+}
+
+function selectStation(key){
+  CURRENT_KEY = key;
+  setActiveTab(key);
+  showView('station');
+
+  const noteEl = document.getElementById('note');
+  noteEl.classList.remove('show', 'error');
+  noteEl.textContent = '';
+
+  const entry = SITE_DATA.stations[key];
+  const stationName = entry && entry.station ? entry.station.name : key;
+  const elevation = entry && entry.station ? entry.station.elevation_ft : null;
+
+  const officialName = entry && entry.station && entry.station.snotel_name ? entry.station.snotel_name : stationName;
+  document.getElementById('station-desc').innerHTML =
+    'Live snow conditions from the <strong>' + officialName + '</strong> SNOTEL station' +
+    (elevation ? ' (' + elevation.toLocaleString() + ' ft)' : '') +
+    ', operated by the USDA NRCS.';
+
+  if (!entry || entry.status !== 'ok') {
+    const errMsg = entry && entry.error ? entry.error : 'No data yet for this station.';
+    document.getElementById('depth-figure').innerHTML = '–<sup>in</sup>';
+    document.getElementById('depth-caption').textContent = 'Waiting on data…';
+    noteEl.textContent = entry && entry.status === 'pending'
+      ? 'First data fetch hasn\'t run yet — trigger it from the Actions tab, or wait for the hourly schedule.'
+      : 'Couldn\'t load data for this station (' + errMsg + ').';
+    noteEl.classList.add('show', entry && entry.status === 'pending' ? '' : 'error');
+    ['12h','24h','48h','7d'].forEach(suffix => {
+      document.getElementById('snow-' + suffix).innerHTML = '–<span class="unit">in</span>';
+      document.getElementById('high-' + suffix).textContent = '–';
+      document.getElementById('low-' + suffix).textContent = '–';
+      document.getElementById('t-snow-' + suffix).textContent = '–';
+      document.getElementById('t-high-' + suffix).textContent = '–';
+      document.getElementById('t-low-' + suffix).textContent = '–';
+      document.getElementById('t-depth-' + suffix).textContent = '–';
+    });
+    ['12h','24h'].forEach(sfx => {
+      document.getElementById('density-' + sfx).textContent = '–';
+      document.getElementById('t-density-' + sfx).textContent = '–';
+    });
+    return;
+  }
+
+  const depth = entry.current_snow_depth_in;
+  document.getElementById('depth-figure').innerHTML = (depth === null ? '–' : depth) + '<sup>in</sup>';
+  document.getElementById('depth-figure').classList.remove('skeleton');
+  document.getElementById('depth-label').textContent = 'Current snow depth at ' + stationName;
+  document.getElementById('depth-caption').textContent =
+    'As of ' + entry.as_of + ', based on the station\'s most recent hourly reading.';
+
+  if (depth !== null && depth < 1) {
+    noteEl.textContent = 'Heads up: snow depth is under an inch right now — you may be looking at off-season or early-season conditions.';
+    noteEl.classList.add('show');
+  }
+
+  const periodMap = { last_12h: '12h', last_24h: '24h', last_48h: '48h', last_7d: '7d' };
+
+  for (const [pkey, suffix] of Object.entries(periodMap)) {
+    const p = entry.periods[pkey] || {};
+    const snowText = (p.snowfall_in === null || p.snowfall_in === undefined) ? 'n/a' : p.snowfall_in;
+    const highText = (p.high_f === null || p.high_f === undefined) ? '–' : p.high_f + '°F';
+    const lowText = (p.low_f === null || p.low_f === undefined) ? '–' : p.low_f + '°F';
+    const depthText = (depth === null || depth === undefined) ? '–' : depth + ' in';
+
+    const snowEl = document.getElementById('snow-' + suffix);
+    snowEl.innerHTML = snowText + '<span class="unit">in</span>';
+    snowEl.classList.remove('skeleton');
+    document.getElementById('high-' + suffix).textContent = highText;
+    document.getElementById('low-' + suffix).textContent = lowText;
+
+    document.getElementById('t-snow-' + suffix).textContent = snowText === 'n/a' ? 'n/a' : snowText + ' in';
+    document.getElementById('t-high-' + suffix).textContent = highText;
+    document.getElementById('t-low-' + suffix).textContent = lowText;
+    document.getElementById('t-depth-' + suffix).textContent = depthText;
+  }
+
+  [['last_12h', '12h'], ['last_24h', '24h']].forEach(([pk, sfx]) => {
+    const pp = entry.periods[pk] || {};
+    const dText = (pp.snow_density_pct === null || pp.snow_density_pct === undefined)
+      ? '–' : pp.snow_density_pct + '%';
+    document.getElementById('density-' + sfx).textContent = dText;
+    document.getElementById('t-density-' + sfx).textContent = dText;
+  });
+
+  updateFooter();
+}
+
+function updateFooter(){
+  const fetchedDate = SITE_DATA.fetched_at_utc ? new Date(SITE_DATA.fetched_at_utc) : null;
+  document.getElementById('footer-text').innerHTML =
+    'Data: USDA NRCS National Water and Climate Center Report Generator. ' +
+    'Provisional data, subject to revision.' +
+    (fetchedDate ? ' Last refreshed ' + fetchedDate.toLocaleString() + '.' : '') +
+    ' Source: <a href="https://wcc.sc.egov.usda.gov/reportGenerator/" target="_blank" rel="noopener">NRCS Report Generator</a>.';
+}
+
+loadData();
+</script>
+</body>
+</html>

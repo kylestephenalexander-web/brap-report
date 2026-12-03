@@ -1,0 +1,47 @@
+{
+  "stations": {
+    "tony-grove": {
+      "status": "pending"
+    },
+    "chalk-creek-1": {
+      "status": "pending"
+    },
+    "farmington": {
+      "status": "pending"
+    },
+    "snowbird": {
+      "status": "pending"
+    },
+    "trial-lake": {
+      "status": "pending"
+    },
+    "togwotee-pass": {
+      "status": "pending"
+    },
+    "midway-valley": {
+      "status": "pending"
+    },
+    "bird-ranch": {
+      "status": "pending"
+    },
+    "bear-river": {
+      "status": "pending"
+    },
+    "grand-targhee": {
+      "status": "pending"
+    }
+  },
+  "station_order": [
+    "tony-grove",
+    "chalk-creek-1",
+    "farmington",
+    "snowbird",
+    "trial-lake",
+    "togwotee-pass",
+    "midway-valley",
+    "bird-ranch",
+    "bear-river",
+    "grand-targhee"
+  ],
+  "fetched_at_utc": null
+}

@@ -16,13 +16,16 @@ Add new stations by adding an entry to the STATIONS list below.
 """
 
 import json
+import re
 import sys
+import time
 import urllib.request
 from datetime import datetime, timedelta
 
 # To add a new station: find its triplet (id:state:SNTL) and elevation from
 # https://wcc.sc.egov.usda.gov/nwcc/yearcount?network=sntl&state=&counttype=statelist
-# then add a line here. "key" becomes the tab id -- keep it short, lowercase, hyphenated.
+# then add a line here. Latitude/longitude are looked up automatically from NRCS;
+# you can also set "lat" and "lon" on a station to override them. "key" becomes the tab id -- keep it short, lowercase, hyphenated.
 STATIONS = [
     {"key": "tony-grove", "name": "Tony Grove Lake", "triplet": "823:ut:SNTL", "elevation_ft": 8450},
     {"key": "chalk-creek-1", "name": "Chalk Creek #1", "triplet": "392:ut:SNTL", "elevation_ft": 9160},
@@ -164,6 +167,84 @@ def period_stats(rows, latest_dt, hours, current_depth, current_swe, with_densit
     return out
 
 
+# ---------------------------------------------------------------------------
+# Station coordinates (from NRCS) and NOAA / National Weather Service forecast
+# ---------------------------------------------------------------------------
+UA = "brap.report snow report (personal project)"
+AWDB_URL = "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/stations?stationTriplets={}&activeOnly=true"
+NWS_POINTS_URL = "https://api.weather.gov/points/{lat:.4f},{lon:.4f}"
+NWS_PAGE_URL = "https://forecast.weather.gov/MapClick.php?lat={lat:.4f}&lon={lon:.4f}"
+
+
+def fetch_json(url, retries=3):
+    last = None
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/geo+json, application/json"})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode("utf-8", errors="replace"))
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(1 + attempt)
+    raise last
+
+
+def fetch_coords(stations):
+    """Look up latitude/longitude for every station from NRCS. Returns {TRIPLET: (lat, lon)}."""
+    triplets = ",".join(s["triplet"].upper() for s in stations)
+    try:
+        rows = fetch_json(AWDB_URL.format(triplets))
+    except Exception as e:  # noqa: BLE001
+        print(f"WARNING: couldn't look up station coordinates: {e}", file=sys.stderr)
+        return {}
+    out = {}
+    for r in rows if isinstance(rows, list) else []:
+        trip = str(r.get("stationTriplet", "")).upper()
+        if r.get("latitude") is not None and r.get("longitude") is not None:
+            out[trip] = (float(r["latitude"]), float(r["longitude"]))
+    return out
+
+
+SNOW_NOTE_RE = re.compile(r"(New (?:snow|total daytime snow|total nighttime snow)[^.]*?(?:accumulation|amounts?)[^.]*\.)", re.I)
+
+
+def snow_note(text):
+    m = SNOW_NOTE_RE.search(text or "")
+    return m.group(1).strip() if m else None
+
+
+def fetch_forecast(lat, lon):
+    """NOAA/NWS 7-day forecast (14 half-day periods) for a point."""
+    try:
+        point = fetch_json(NWS_POINTS_URL.format(lat=lat, lon=lon))
+        props = point["properties"]
+        fc = fetch_json(props["forecast"])
+        periods = []
+        for p in fc["properties"]["periods"][:14]:
+            pop = (p.get("probabilityOfPrecipitation") or {}).get("value")
+            periods.append(
+                {
+                    "name": p.get("name"),
+                    "is_day": bool(p.get("isDaytime")),
+                    "temp_f": p.get("temperature") if p.get("temperatureUnit", "F") == "F" else None,
+                    "short": p.get("shortForecast"),
+                    "precip_pct": pop,
+                    "wind": " ".join(x for x in [p.get("windDirection"), p.get("windSpeed")] if x) or None,
+                    "icon": p.get("icon"),
+                    "snow_note": snow_note(p.get("detailedForecast")),
+                }
+            )
+        return {
+            "status": "ok",
+            "periods": periods,
+            "updated": fc["properties"].get("updateTime") or fc["properties"].get("generatedAt"),
+            "url": NWS_PAGE_URL.format(lat=lat, lon=lon),
+        }
+    except Exception as e:  # noqa: BLE001
+        print(f"ERROR fetching NOAA forecast for {lat},{lon}: {e}", file=sys.stderr)
+        return {"status": "error", "error": str(e), "url": NWS_PAGE_URL.format(lat=lat, lon=lon)}
+
+
 def fetch_station(station):
     meta = {
         "name": station["name"],
@@ -172,6 +253,9 @@ def fetch_station(station):
     }
     if station.get("snotel_name"):
         meta["snotel_name"] = station["snotel_name"]
+    if station.get("lat") is not None and station.get("lon") is not None:
+        meta["latitude"] = round(station["lat"], 4)
+        meta["longitude"] = round(station["lon"], 4)
     try:
         csv_text = fetch_csv(csv_url(station["triplet"]))
         rows = despike_depth(parse_rows(csv_text))
@@ -197,6 +281,9 @@ def fetch_station(station):
             if current_depth_dt
             else None,
             "periods": periods,
+            "forecast": fetch_forecast(station["lat"], station["lon"])
+            if station.get("lat") is not None and station.get("lon") is not None
+            else {"status": "error", "error": "No coordinates for this station"},
             "status": "ok",
         }
 
@@ -206,6 +293,11 @@ def fetch_station(station):
 
 
 def main():
+    coords = fetch_coords(STATIONS)
+    for station in STATIONS:
+        if station.get("lat") is None and station["triplet"].upper() in coords:
+            station["lat"], station["lon"] = coords[station["triplet"].upper()]
+
     stations_data = {}
     for station in STATIONS:
         stations_data[station["key"]] = fetch_station(station)

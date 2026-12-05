@@ -1143,16 +1143,6 @@
         "status": "ok",
         "periods": [
           {
-            "name": "This Afternoon",
-            "is_day": true,
-            "temp_f": 28,
-            "short": "Mostly Cloudy",
-            "precip_pct": 7,
-            "wind": "SW 9 mph",
-            "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-            "snow_note": null
-          },
-          {
             "name": "Tonight",
             "is_day": false,
             "temp_f": 11,
@@ -1281,6 +1271,16 @@
             "wind": "WSW 2 to 8 mph",
             "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
             "snow_note": null
+          },
+          {
+            "name": "Friday",
+            "is_day": true,
+            "temp_f": 31,
+            "short": "Sunny",
+            "precip_pct": 6,
+            "wind": "W 9 mph",
+            "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+            "snow_note": null
           }
         ],
         "updated": "2026-12-04T20:41:29+00:00",
@@ -1327,16 +1327,6 @@
       "forecast": {
         "status": "ok",
         "periods": [
-          {
-            "name": "This Afternoon",
-            "is_day": true,
-            "temp_f": 29,
-            "short": "Snow Likely",
-            "precip_pct": 72,
-            "wind": "ESE 9 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium",
-            "snow_note": "New snow accumulation of 3 to 5 inches possible."
-          },
           {
             "name": "Tonight",
             "is_day": false,
@@ -1466,6 +1456,16 @@
             "wind": "SW 9 to 17 mph",
             "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,90?size=medium",
             "snow_note": "New snow accumulation of 3 to 7 inches possible."
+          },
+          {
+            "name": "Friday",
+            "is_day": true,
+            "temp_f": 21,
+            "short": "Snow",
+            "precip_pct": 91,
+            "wind": "W 12 to 17 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium",
+            "snow_note": "New snow accumulation of 3 to 7 inches possible."
           }
         ],
         "updated": "2026-12-05T00:01:52+00:00",
@@ -1511,16 +1511,6 @@
       "forecast": {
         "status": "ok",
         "periods": [
-          {
-            "name": "This Afternoon",
-            "is_day": true,
-            "temp_f": 41,
-            "short": "Chance Light Snow",
-            "precip_pct": 53,
-            "wind": "S 2 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium",
-            "snow_note": "New snow accumulation of less than one inch possible."
-          },
           {
             "name": "Tonight",
             "is_day": false,
@@ -1650,6 +1640,16 @@
             "wind": "SSW 9 to 15 mph",
             "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,70?size=medium",
             "snow_note": "New snow accumulation of around one inch possible."
+          },
+          {
+            "name": "Friday",
+            "is_day": true,
+            "temp_f": 34,
+            "short": "Light Snow",
+            "precip_pct": 76,
+            "wind": "WSW 10 to 15 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium",
+            "snow_note": "New snow accumulation of 1 to 3 inches possible."
           }
         ],
         "updated": "2026-12-04T20:41:29+00:00",
@@ -1695,16 +1695,6 @@
       "forecast": {
         "status": "ok",
         "periods": [
-          {
-            "name": "This Afternoon",
-            "is_day": true,
-            "temp_f": 26,
-            "short": "Chance Light Snow",
-            "precip_pct": 34,
-            "wind": "E 7 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium",
-            "snow_note": "New snow accumulation of less than half an inch possible."
-          },
           {
             "name": "Tonight",
             "is_day": false,
@@ -1834,6 +1824,16 @@
             "wind": "SSW 15 to 22 mph",
             "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,90?size=medium",
             "snow_note": "New snow accumulation of 8 to 12 inches possible."
+          },
+          {
+            "name": "Friday",
+            "is_day": true,
+            "temp_f": 17,
+            "short": "Snow",
+            "precip_pct": 92,
+            "wind": "WSW 9 to 18 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium",
+            "snow_note": "New snow accumulation of 5 to 9 inches possible."
           }
         ],
         "updated": "2026-12-05T00:01:52+00:00",
@@ -1854,5 +1854,5 @@
     "bear-river",
     "grand-targhee"
   ],
-  "fetched_at_utc": "2026-12-05T00:43:40Z"
+  "fetched_at_utc": "2026-12-05T01:00:29Z"
 }

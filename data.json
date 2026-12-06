@@ -16,7 +16,7 @@
         "elevation_ft": 9160
       },
       "status": "error",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 504: Gateway Time-out"
     },
     "farmington": {
       "station": {
@@ -104,5 +104,5 @@
     "bear-river",
     "grand-targhee"
   ],
-  "fetched_at_utc": "2026-12-06T02:27:47Z"
+  "fetched_at_utc": "2026-12-06T02:31:28Z"
 }

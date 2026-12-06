@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """
 Fetches hourly SNOTEL data for one or more stations and computes, per station:
-  - snowfall totals over the last 12h / 24h / 48h / 7 days (change in snow depth)
+  - snowfall totals over the last 12h / 24h / 48h / 7 days: the sum of every hour-to-hour
+    INCREASE in snow depth (decreases from settling or wind are ignored)
   - high / low observed air temperature over each of those windows
   - current total snow depth
   - snow density (%) for the last 12h and 24h only: change in snow water equivalent
-    divided by change in snow depth
+    divided by snowfall, both measured as the sum of hourly increases
 
 The "7 day" window uses the oldest data point the report returns (the report
 covers about 6 days 23 hours), so it never comes back empty just because the
@@ -142,14 +143,30 @@ def round_or_none(x, n=1):
     return None if x is None else round(x, n)
 
 
+def positive_gain(rows, start_dt, field):
+    """Walk the readings after start_dt in order and add up only the increases from one
+    reading to the next. Decreases (settling, wind loss, melt) are ignored, never subtracted.
+    Because every window is built from the same hour-to-hour steps, a longer window can never
+    come out smaller than a shorter one."""
+    prev = baseline_value(rows, start_dt, field)
+    if prev is None:
+        return None
+    total = 0.0
+    for r in rows:
+        if r["dt"] <= start_dt or r[field] is None:
+            continue
+        if r[field] > prev:
+            total += r[field] - prev
+        prev = r[field]
+    return total
+
+
 def period_stats(rows, latest_dt, hours, current_depth, current_swe, with_density=False):
     # Never reach back past the oldest data point we actually have.
     start_dt = max(latest_dt - timedelta(hours=hours), rows[0]["dt"])
 
-    start_depth = baseline_value(rows, start_dt, "snwd")
-    snowfall = None
-    if start_depth is not None and current_depth is not None:
-        snowfall = max(0.0, round(current_depth - start_depth, 1))
+    gain = positive_gain(rows, start_dt, "snwd")
+    snowfall = None if gain is None else round(gain, 1)
 
     high, low = high_low(rows, start_dt, latest_dt, "tobs")
     out = {
@@ -160,18 +177,10 @@ def period_stats(rows, latest_dt, hours, current_depth, current_swe, with_densit
 
     if with_density:
         density = None
-        start_swe = baseline_value(rows, start_dt, "wteq")
-        if (
-            start_depth is not None
-            and current_depth is not None
-            and start_swe is not None
-            and current_swe is not None
-        ):
-            d_depth = current_depth - start_depth
-            d_swe = current_swe - start_swe
-            # Only meaningful when the pack actually grew in both depth and water.
-            if d_depth > 0 and d_swe > 0:
-                density = round(d_swe / d_depth * 100, 1)
+        swe_gain = positive_gain(rows, start_dt, "wteq")
+        # Water gained divided by snow gained, using the same hour-to-hour increases.
+        if gain is not None and swe_gain is not None and gain > 0 and swe_gain > 0:
+            density = round(swe_gain / gain * 100, 1)
         out["snow_density_pct"] = density
 
     return out

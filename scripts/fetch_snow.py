@@ -176,16 +176,16 @@ NWS_POINTS_URL = "https://api.weather.gov/points/{lat:.4f},{lon:.4f}"
 NWS_PAGE_URL = "https://forecast.weather.gov/MapClick.php?lat={lat:.4f}&lon={lon:.4f}"
 
 
-def fetch_json(url, retries=3):
+def fetch_json(url, retries=2, timeout=12):
     last = None
     for attempt in range(retries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/geo+json, application/json"})
-            with urllib.request.urlopen(req, timeout=30) as resp:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return json.loads(resp.read().decode("utf-8", errors="replace"))
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(1 + attempt)
+            time.sleep(1)
     raise last
 
 
@@ -213,8 +213,14 @@ def snow_note(text):
     return m.group(1).strip() if m else None
 
 
+FORECAST_BUDGET_SECONDS = 150
+_forecast_started = time.time()
+
+
 def fetch_forecast(lat, lon):
     """NOAA/NWS 7-day forecast (14 half-day periods) for a point."""
+    if time.time() - _forecast_started > FORECAST_BUDGET_SECONDS:
+        return {"status": "error", "error": "Skipped: forecast time budget used up", "url": NWS_PAGE_URL.format(lat=lat, lon=lon)}
     try:
         point = fetch_json(NWS_POINTS_URL.format(lat=lat, lon=lon))
         props = point["properties"]

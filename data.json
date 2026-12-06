@@ -25,7 +25,7 @@
         "elevation_ft": 7920
       },
       "status": "error",
-      "error": "HTTP Error 504: Gateway Time-out"
+      "error": "The read operation timed out"
     },
     "snowbird": {
       "station": {
@@ -34,7 +34,7 @@
         "elevation_ft": 9170
       },
       "status": "error",
-      "error": "HTTP Error 504: Gateway Time-out"
+      "error": "<urlopen error timed out>"
     },
     "trial-lake": {
       "station": {
@@ -43,7 +43,7 @@
         "elevation_ft": 9970
       },
       "status": "error",
-      "error": "HTTP Error 504: Gateway Time-out"
+      "error": "<urlopen error timed out>"
     },
     "togwotee-pass": {
       "station": {
@@ -52,7 +52,7 @@
         "elevation_ft": 9590
       },
       "status": "error",
-      "error": "HTTP Error 504: Gateway Time-out"
+      "error": "<urlopen error timed out>"
     },
     "midway-valley": {
       "station": {
@@ -71,7 +71,7 @@
         "snotel_name": "Blind Bull Sum"
       },
       "status": "error",
-      "error": "HTTP Error 504: Gateway Time-out"
+      "error": "The read operation timed out"
     },
     "bear-river": {
       "station": {
@@ -80,7 +80,7 @@
         "elevation_ft": 8510
       },
       "status": "error",
-      "error": "HTTP Error 504: Gateway Time-out"
+      "error": "The read operation timed out"
     },
     "grand-targhee": {
       "station": {
@@ -104,5 +104,5 @@
     "bear-river",
     "grand-targhee"
   ],
-  "fetched_at_utc": "2026-12-06T02:31:28Z"
+  "fetched_at_utc": "2026-12-06T03:04:59Z"
 }

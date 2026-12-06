@@ -2,7 +2,7 @@
 """
 Fetches hourly SNOTEL data for one or more stations and computes, per station:
   - snowfall totals over the last 12h / 24h / 48h / 7 days: the sum of every hour-to-hour
-    INCREASE in snow depth (decreases from settling or wind are ignored)
+    INCREASE in snow depth, ignoring wiggles smaller than NOISE_DEPTH_IN and ignoring all decreases
   - high / low observed air temperature over each of those windows
   - current total snow depth
   - snow density (%) for the last 12h and 24h only: change in snow water equivalent
@@ -143,29 +143,52 @@ def round_or_none(x, n=1):
     return None if x is None else round(x, n)
 
 
-def positive_gain(rows, start_dt, field):
-    """Walk the readings after start_dt in order and add up only the increases from one
-    reading to the next. Decreases (settling, wind loss, melt) are ignored, never subtracted.
-    Because every window is built from the same hour-to-hour steps, a longer window can never
-    come out smaller than a shorter one."""
-    prev = baseline_value(rows, start_dt, field)
-    if prev is None:
-        return None
-    total = 0.0
+# Sensor wiggle filter. SNOTEL depth is whole inches and bounces +/-1 in hour to hour, so a
+# rise only counts once depth is at least this far above its most recent low. (Tested: 2 in is NOT
+# enough, ordinary +/-1 in noise still piled up ~50 in over a quiet week; 3 in filters it out.)
+NOISE_DEPTH_IN = 3.0
+NOISE_SWE_IN = 0.3
+
+
+def gain_chain(rows, field, threshold):
+    """Walk ALL readings once, oldest to newest, and return every counted gain as
+    (time, low it rose from, new value). A reading at or below the running reference lowers the
+    reference (settling, wind, melt are never subtracted). A reading above it counts only once it is
+    at least `threshold` above the reference; then the reference moves up to that reading.
+    Every window total is sliced from this one chain, so a longer window can never be smaller than a
+    shorter one."""
+    ref = None
+    steps = []
     for r in rows:
-        if r["dt"] <= start_dt or r[field] is None:
+        v = r[field]
+        if v is None:
             continue
-        if r[field] > prev:
-            total += r[field] - prev
-        prev = r[field]
-    return total
+        if ref is None or v <= ref:
+            ref = v
+        elif v - ref >= threshold - 1e-9:
+            steps.append((r["dt"], ref, v))
+            ref = v
+    return steps
+
+
+def positive_gain(rows, start_dt, field, threshold):
+    if baseline_value(rows, start_dt, field) is None:
+        return None
+    return sum(new - old for t, old, new in gain_chain(rows, field, threshold) if t > start_dt)
+
+
+def gain_steps(rows, start_dt, field, threshold):
+    base = baseline_value(rows, start_dt, field)
+    if base is None:
+        return None, []
+    return base, [x for x in gain_chain(rows, field, threshold) if x[0] > start_dt]
 
 
 def period_stats(rows, latest_dt, hours, current_depth, current_swe, with_density=False):
     # Never reach back past the oldest data point we actually have.
     start_dt = max(latest_dt - timedelta(hours=hours), rows[0]["dt"])
 
-    gain = positive_gain(rows, start_dt, "snwd")
+    gain = positive_gain(rows, start_dt, "snwd", NOISE_DEPTH_IN)
     snowfall = None if gain is None else round(gain, 1)
 
     high, low = high_low(rows, start_dt, latest_dt, "tobs")
@@ -177,7 +200,7 @@ def period_stats(rows, latest_dt, hours, current_depth, current_swe, with_densit
 
     if with_density:
         density = None
-        swe_gain = positive_gain(rows, start_dt, "wteq")
+        swe_gain = positive_gain(rows, start_dt, "wteq", NOISE_SWE_IN)
         # Water gained divided by snow gained, using the same hour-to-hour increases.
         if gain is not None and swe_gain is not None and gain > 0 and swe_gain > 0:
             density = round(swe_gain / gain * 100, 1)
@@ -298,8 +321,23 @@ def fetch_station(station):
             "last_7d": period_stats(rows, latest_dt, 24 * 7, current_depth, current_swe),
         }
 
+        start7 = max(latest_dt - timedelta(hours=24 * 7), rows[0]["dt"])
+        base7, steps7 = gain_steps(rows, start7, "snwd", NOISE_DEPTH_IN)
+        math7d = {
+            "start": start7.strftime("%Y-%m-%d %H:%M"),
+            "end": latest_dt.strftime("%Y-%m-%d %H:%M"),
+            "threshold_in": NOISE_DEPTH_IN,
+            "start_depth_in": base7,
+            "end_depth_in": current_depth,
+            "steps": [
+                {"t": t.strftime("%Y-%m-%d %H:%M"), "from": old, "to": new, "gain": round(new - old, 1)}
+                for t, old, new in steps7
+            ],
+        }
+
         return {
             "station": meta,
+            "math_7d": math7d,
             "as_of": latest_dt.strftime("%Y-%m-%d %H:%M"),
             "current_snow_depth_in": round_or_none(current_depth),
             "current_snow_depth_as_of": current_depth_dt.strftime("%Y-%m-%d %H:%M")

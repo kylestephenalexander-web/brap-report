@@ -20,6 +20,7 @@ import re
 import sys
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
 # To add a new station: find its triplet (id:state:SNTL) and elevation from
@@ -50,10 +51,19 @@ def csv_url(triplet):
     )
 
 
-def fetch_csv(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "wheretobrap-snow-bot/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+def fetch_csv(url, attempts=4, timeout=40):
+    """Fetch the NRCS CSV, retrying with a pause between tries (their server sometimes returns 502/504)."""
+    last = None
+    for i in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "wheretobrap-snow-bot/1.0"})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read().decode("utf-8", errors="replace")
+        except Exception as e:  # noqa: BLE001
+            last = e
+            if i < attempts - 1:
+                time.sleep(4 * (i + 1))
+    raise last
 
 
 def parse_float(s):
@@ -287,6 +297,7 @@ def fetch_station(station):
             if current_depth_dt
             else None,
             "periods": periods,
+            "updated_utc": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
             "forecast": fetch_forecast(station["lat"], station["lon"])
             if station.get("lat") is not None and station.get("lon") is not None
             else {"status": "error", "error": "No coordinates for this station"},
@@ -304,9 +315,33 @@ def main():
         if station.get("lat") is None and station["triplet"].upper() in coords:
             station["lat"], station["lon"] = coords[station["triplet"].upper()]
 
+    # Last good data, so a bad NRCS day doesn't wipe the site.
+    previous = {}
+    try:
+        with open(OUTPUT_PATH) as f:
+            previous = json.load(f).get("stations", {})
+    except Exception:  # noqa: BLE001
+        pass
+
+    # Fetch a few stations at once so retries don't add up one after another.
+    results = {}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures = {s["key"]: pool.submit(fetch_station, s) for s in STATIONS}
+        for key, fut in futures.items():
+            results[key] = fut.result()
+
     stations_data = {}
     for station in STATIONS:
-        stations_data[station["key"]] = fetch_station(station)
+        key = station["key"]
+        entry = results[key]
+        prev = previous.get(key)
+        if entry.get("status") != "ok" and prev and prev.get("status") == "ok":
+            prev = dict(prev)
+            prev["stale"] = True
+            prev["stale_error"] = entry.get("error")
+            # keep today's forecast info out of it; the old forecast is still the latest we have
+            entry = prev
+        stations_data[key] = entry
 
     data = {
         "stations": stations_data,

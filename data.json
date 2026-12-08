@@ -9,11 +9,11 @@
         "longitude": -111.6296
       },
       "math_7d": {
-        "start": "2026-11-30 23:00",
-        "end": "2026-12-07 23:00",
+        "start": "2026-12-01 12:00",
+        "end": "2026-12-08 12:00",
         "threshold_in": 3.0,
         "start_depth_in": 17.0,
-        "end_depth_in": 26.0,
+        "end_depth_in": 25.0,
         "steps": [
           {
             "t": "2026-12-04 06:00",
@@ -47,84 +47,74 @@
           }
         ]
       },
-      "as_of": "2026-12-07 23:00",
-      "current_snow_depth_in": 26.0,
-      "current_snow_depth_as_of": "2026-12-07 23:00",
+      "as_of": "2026-12-08 12:00",
+      "current_snow_depth_in": 25.0,
+      "current_snow_depth_as_of": "2026-12-08 12:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0,
-          "high_f": 27.5,
-          "low_f": 12.0,
+          "high_f": 19.6,
+          "low_f": 8.4,
           "snow_density_pct": null
         },
         "last_24h": {
           "snowfall_in": 0,
-          "high_f": 29.3,
-          "low_f": 12.0,
+          "high_f": 26.1,
+          "low_f": 8.4,
           "snow_density_pct": null
         },
         "last_48h": {
           "snowfall_in": 0,
           "high_f": 29.3,
-          "low_f": 12.0
+          "low_f": 8.4
         },
         "last_7d": {
           "snowfall_in": 15.0,
           "high_f": 41.7,
-          "low_f": 12.0
+          "low_f": 8.4
         }
       },
-      "updated_utc": "2026-12-08T08:13:34Z",
+      "updated_utc": "2026-12-08T20:33:35Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
-            "is_day": false,
-            "temp_f": 9,
-            "short": "Partly Cloudy",
-            "precip_pct": 0,
-            "wind": "NNW 1 mph",
-            "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
-            "snow_note": null
-          },
-          {
-            "name": "Tuesday",
+            "name": "This Afternoon",
             "is_day": true,
             "temp_f": 22,
             "short": "Mostly Sunny",
-            "precip_pct": 3,
-            "wind": "NW 1 to 9 mph",
+            "precip_pct": 1,
+            "wind": "WNW 10 mph",
             "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
             "snow_note": null
           },
           {
-            "name": "Tuesday Night",
+            "name": "Tonight",
             "is_day": false,
             "temp_f": 15,
             "short": "Mostly Cloudy",
-            "precip_pct": 11,
-            "wind": "W 8 to 16 mph",
+            "precip_pct": 12,
+            "wind": "WNW 9 to 16 mph",
             "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
             "snow_note": null
           },
           {
             "name": "Wednesday",
             "is_day": true,
-            "temp_f": 26,
+            "temp_f": 25,
             "short": "Partly Sunny",
             "precip_pct": 12,
-            "wind": "W 6 to 16 mph",
+            "wind": "W 9 to 16 mph",
             "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
             "snow_note": null
           },
           {
             "name": "Wednesday Night",
             "is_day": false,
-            "temp_f": 18,
+            "temp_f": 19,
             "short": "Partly Cloudy",
             "precip_pct": 2,
-            "wind": "WSW 6 mph",
+            "wind": "WSW 3 to 9 mph",
             "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
             "snow_note": null
           },
@@ -132,94 +122,104 @@
             "name": "Thursday",
             "is_day": true,
             "temp_f": 33,
-            "short": "Mostly Sunny",
+            "short": "Sunny",
             "precip_pct": 0,
             "wind": "SSW 3 to 7 mph",
-            "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+            "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
             "snow_note": null
           },
           {
             "name": "Thursday Night",
             "is_day": false,
-            "temp_f": 19,
-            "short": "Partly Cloudy then Light Snow",
-            "precip_pct": 77,
-            "wind": "SSW 7 to 15 mph",
-            "icon": "https://api.weather.gov/icons/land/night/sct/snow,80?size=medium",
+            "temp_f": 20,
+            "short": "Partly Cloudy then Light Snow Likely",
+            "precip_pct": 68,
+            "wind": "SSW 7 to 14 mph",
+            "icon": "https://api.weather.gov/icons/land/night/sct/snow,70?size=medium",
             "snow_note": "New snow accumulation of less than one inch possible."
           },
           {
             "name": "Friday",
             "is_day": true,
-            "temp_f": 25,
+            "temp_f": 23,
             "short": "Light Snow",
             "precip_pct": 92,
-            "wind": "W 12 to 15 mph",
+            "wind": "W 14 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium",
-            "snow_note": "New snow accumulation of 1 to 3 inches possible."
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Friday Night",
             "is_day": false,
-            "temp_f": 10,
+            "temp_f": 11,
             "short": "Light Snow Likely",
-            "precip_pct": 60,
-            "wind": "W 6 to 17 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,50?size=medium",
-            "snow_note": "New snow accumulation of 1 to 2 inches possible."
+            "precip_pct": 72,
+            "wind": "W 8 to 21 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Saturday",
             "is_day": true,
-            "temp_f": 16,
+            "temp_f": 15,
             "short": "Chance Light Snow",
             "precip_pct": 47,
-            "wind": "W 5 to 10 mph",
+            "wind": "W 7 to 10 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,30?size=medium",
             "snow_note": "New snow accumulation of less than one inch possible."
           },
           {
             "name": "Saturday Night",
             "is_day": false,
-            "temp_f": 6,
-            "short": "Mostly Cloudy then Slight Chance Light Snow",
-            "precip_pct": 16,
-            "wind": "WSW 7 mph",
-            "icon": "https://api.weather.gov/icons/land/night/cold/snow,20?size=medium",
+            "temp_f": 7,
+            "short": "Slight Chance Light Snow then Mostly Cloudy",
+            "precip_pct": 15,
+            "wind": "WSW 10 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,20/cold?size=medium",
             "snow_note": null
           },
           {
             "name": "Sunday",
             "is_day": true,
-            "temp_f": 18,
-            "short": "Light Snow Likely",
-            "precip_pct": 60,
-            "wind": "WSW 6 to 13 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,60?size=medium",
-            "snow_note": "New snow accumulation of 1 to 2 inches possible."
+            "temp_f": 15,
+            "short": "Light Snow",
+            "precip_pct": 76,
+            "wind": "WSW 9 to 15 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,80?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Sunday Night",
             "is_day": false,
-            "temp_f": 13,
-            "short": "Light Snow Likely",
-            "precip_pct": 60,
-            "wind": "WSW 8 to 15 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium",
+            "temp_f": 11,
+            "short": "Light Snow",
+            "precip_pct": 76,
+            "wind": "WSW 8 to 16 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,40?size=medium",
             "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Monday",
             "is_day": true,
-            "temp_f": 24,
+            "temp_f": 20,
             "short": "Chance Light Snow",
-            "precip_pct": 48,
+            "precip_pct": 34,
             "wind": "WSW 6 to 12 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,50?size=medium",
-            "snow_note": "New snow accumulation of less than one inch possible."
+            "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium",
+            "snow_note": "New snow accumulation of around one inch possible."
+          },
+          {
+            "name": "Monday Night",
+            "is_day": false,
+            "temp_f": 15,
+            "short": "Chance Light Snow",
+            "precip_pct": 54,
+            "wind": "WSW 9 to 14 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,50?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           }
         ],
-        "updated": "2026-12-08T06:31:19+00:00",
+        "updated": "2026-12-08T18:31:26+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=41.8983&lon=-111.6296"
       },
       "status": "ok"
@@ -233,10 +233,10 @@
         "longitude": -111.0477
       },
       "math_7d": {
-        "start": "2026-11-30 23:00",
-        "end": "2026-12-07 23:00",
+        "start": "2026-12-01 12:00",
+        "end": "2026-12-08 12:00",
         "threshold_in": 3.0,
-        "start_depth_in": 11.0,
+        "start_depth_in": 12.0,
         "end_depth_in": 19.0,
         "steps": [
           {
@@ -265,63 +265,53 @@
           }
         ]
       },
-      "as_of": "2026-12-07 23:00",
+      "as_of": "2026-12-08 12:00",
       "current_snow_depth_in": 19.0,
-      "current_snow_depth_as_of": "2026-12-07 23:00",
+      "current_snow_depth_as_of": "2026-12-08 12:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0,
-          "high_f": 32.7,
-          "low_f": 10.4,
+          "high_f": 26.2,
+          "low_f": 7.7,
           "snow_density_pct": null
         },
         "last_24h": {
           "snowfall_in": 0,
-          "high_f": 32.7,
-          "low_f": 10.4,
+          "high_f": 30.9,
+          "low_f": 7.7,
           "snow_density_pct": null
         },
         "last_48h": {
           "snowfall_in": 0,
           "high_f": 32.7,
-          "low_f": 10.4
+          "low_f": 7.7
         },
         "last_7d": {
           "snowfall_in": 13.0,
           "high_f": 39.9,
-          "low_f": 10.4
+          "low_f": 7.7
         }
       },
-      "updated_utc": "2026-12-08T08:13:34Z",
+      "updated_utc": "2026-12-08T20:33:35Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
-            "is_day": false,
-            "temp_f": 9,
-            "short": "Mostly Clear",
-            "precip_pct": 0,
-            "wind": "NNW 6 mph",
-            "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
-            "snow_note": null
-          },
-          {
-            "name": "Tuesday",
+            "name": "This Afternoon",
             "is_day": true,
             "temp_f": 26,
             "short": "Sunny",
-            "precip_pct": 3,
-            "wind": "NNW 6 to 9 mph",
+            "precip_pct": 1,
+            "wind": "NNW 9 mph",
             "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
             "snow_note": null
           },
           {
-            "name": "Tuesday Night",
+            "name": "Tonight",
             "is_day": false,
-            "temp_f": 17,
+            "temp_f": 18,
             "short": "Partly Cloudy",
-            "precip_pct": 6,
+            "precip_pct": 9,
             "wind": "WNW 7 to 15 mph",
             "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
             "snow_note": null
@@ -329,27 +319,27 @@
           {
             "name": "Wednesday",
             "is_day": true,
-            "temp_f": 29,
+            "temp_f": 28,
             "short": "Partly Sunny",
-            "precip_pct": 10,
-            "wind": "W 6 to 15 mph",
+            "precip_pct": 9,
+            "wind": "W 9 to 15 mph",
             "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
             "snow_note": null
           },
           {
             "name": "Wednesday Night",
             "is_day": false,
-            "temp_f": 20,
-            "short": "Partly Cloudy",
+            "temp_f": 21,
+            "short": "Mostly Clear",
             "precip_pct": 2,
-            "wind": "SSW 8 mph",
-            "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+            "wind": "SW 9 mph",
+            "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
             "snow_note": null
           },
           {
             "name": "Thursday",
             "is_day": true,
-            "temp_f": 37,
+            "temp_f": 38,
             "short": "Sunny",
             "precip_pct": 0,
             "wind": "SSW 6 to 12 mph",
@@ -361,83 +351,93 @@
             "is_day": false,
             "temp_f": 25,
             "short": "Mostly Clear then Slight Chance Light Snow",
-            "precip_pct": 23,
-            "wind": "S 12 to 23 mph",
+            "precip_pct": 22,
+            "wind": "S 12 to 22 mph",
             "icon": "https://api.weather.gov/icons/land/night/wind_few/snow,20?size=medium",
             "snow_note": null
           },
           {
             "name": "Friday",
             "is_day": true,
-            "temp_f": 29,
+            "temp_f": 27,
             "short": "Light Snow",
-            "precip_pct": 87,
-            "wind": "WSW 16 to 22 mph",
+            "precip_pct": 93,
+            "wind": "WSW 15 to 22 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium",
             "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Friday Night",
             "is_day": false,
-            "temp_f": 9,
+            "temp_f": 10,
             "short": "Light Snow Likely",
-            "precip_pct": 55,
-            "wind": "W 7 to 16 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,50?size=medium",
-            "snow_note": "New snow accumulation of 1 to 3 inches possible."
+            "precip_pct": 57,
+            "wind": "W 9 to 17 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Saturday",
             "is_day": true,
-            "temp_f": 15,
-            "short": "Chance Light Snow",
-            "precip_pct": 50,
-            "wind": "W 7 to 12 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium",
-            "snow_note": "New snow accumulation of around one inch possible."
+            "temp_f": 14,
+            "short": "Light Snow Likely",
+            "precip_pct": 57,
+            "wind": "W 8 to 14 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium",
+            "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Saturday Night",
             "is_day": false,
             "temp_f": 3,
-            "short": "Slight Chance Light Snow then Mostly Cloudy",
-            "precip_pct": 18,
-            "wind": "SW 7 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,20/cold?size=medium",
+            "short": "Chance Light Snow",
+            "precip_pct": 28,
+            "wind": "SW 7 to 10 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,20?size=medium",
             "snow_note": "New snow accumulation of less than half an inch possible."
           },
           {
             "name": "Sunday",
             "is_day": true,
-            "temp_f": 20,
-            "short": "Chance Light Snow",
-            "precip_pct": 44,
-            "wind": "SSW 7 to 13 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,40?size=medium",
-            "snow_note": null
+            "temp_f": 17,
+            "short": "Light Snow",
+            "precip_pct": 75,
+            "wind": "SSW 10 to 15 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,80?size=medium",
+            "snow_note": "New snow accumulation of 1 to 2 inches possible."
           },
           {
             "name": "Sunday Night",
             "is_day": false,
-            "temp_f": 15,
-            "short": "Chance Light Snow",
-            "precip_pct": 53,
-            "wind": "SW 10 to 15 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium",
-            "snow_note": "New snow accumulation of around one inch possible."
+            "temp_f": 12,
+            "short": "Light Snow",
+            "precip_pct": 75,
+            "wind": "SW 16 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,50?size=medium",
+            "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Monday",
             "is_day": true,
-            "temp_f": 26,
+            "temp_f": 21,
             "short": "Chance Light Snow",
-            "precip_pct": 38,
+            "precip_pct": 33,
             "wind": "SW 10 to 14 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium",
+            "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium",
             "snow_note": "New snow accumulation of less than half an inch possible."
+          },
+          {
+            "name": "Monday Night",
+            "is_day": false,
+            "temp_f": 15,
+            "short": "Chance Light Snow",
+            "precip_pct": 34,
+            "wind": "SW 10 to 15 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium",
+            "snow_note": "New snow accumulation of less than one inch possible."
           }
         ],
-        "updated": "2026-12-08T06:31:19+00:00",
+        "updated": "2026-12-08T18:31:26+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.8546&lon=-111.0477"
       },
       "status": "ok"
@@ -451,8 +451,8 @@
         "longitude": -111.8097
       },
       "math_7d": {
-        "start": "2026-11-30 23:00",
-        "end": "2026-12-07 23:00",
+        "start": "2026-12-01 12:00",
+        "end": "2026-12-08 12:00",
         "threshold_in": 3.0,
         "start_depth_in": 14.0,
         "end_depth_in": 26.0,
@@ -489,84 +489,74 @@
           }
         ]
       },
-      "as_of": "2026-12-07 23:00",
+      "as_of": "2026-12-08 12:00",
       "current_snow_depth_in": 26.0,
-      "current_snow_depth_as_of": "2026-12-07 23:00",
+      "current_snow_depth_as_of": "2026-12-08 12:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0,
-          "high_f": 25.2,
-          "low_f": 14.7,
+          "high_f": 18.9,
+          "low_f": 9.7,
           "snow_density_pct": null
         },
         "last_24h": {
           "snowfall_in": 0,
           "high_f": 25.2,
-          "low_f": 11.7,
+          "low_f": 9.7,
           "snow_density_pct": null
         },
         "last_48h": {
           "snowfall_in": 0,
           "high_f": 25.2,
-          "low_f": 11.7
+          "low_f": 9.7
         },
         "last_7d": {
           "snowfall_in": 16.0,
           "high_f": 42.1,
-          "low_f": 11.7
+          "low_f": 9.7
         }
       },
-      "updated_utc": "2026-12-08T08:13:34Z",
+      "updated_utc": "2026-12-08T20:33:35Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
-            "is_day": false,
-            "temp_f": 14,
-            "short": "Partly Cloudy",
-            "precip_pct": 0,
-            "wind": "NNW 10 mph",
-            "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-            "snow_note": null
-          },
-          {
-            "name": "Tuesday",
+            "name": "This Afternoon",
             "is_day": true,
             "temp_f": 22,
             "short": "Mostly Sunny",
-            "precip_pct": 2,
-            "wind": "NNW 8 to 12 mph",
+            "precip_pct": 1,
+            "wind": "WNW 8 to 12 mph",
             "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
             "snow_note": null
           },
           {
-            "name": "Tuesday Night",
+            "name": "Tonight",
             "is_day": false,
             "temp_f": 17,
             "short": "Partly Cloudy",
             "precip_pct": 3,
-            "wind": "WNW 8 to 12 mph",
+            "wind": "WNW 8 to 14 mph",
             "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
             "snow_note": null
           },
           {
             "name": "Wednesday",
             "is_day": true,
-            "temp_f": 29,
+            "temp_f": 27,
             "short": "Mostly Sunny",
             "precip_pct": 3,
-            "wind": "WSW 3 to 10 mph",
+            "wind": "W 14 mph",
             "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
             "snow_note": null
           },
           {
             "name": "Wednesday Night",
             "is_day": false,
-            "temp_f": 20,
+            "temp_f": 21,
             "short": "Mostly Clear",
             "precip_pct": 0,
-            "wind": "SSE 6 mph",
+            "wind": "S 5 to 12 mph",
             "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
             "snow_note": null
           },
@@ -584,84 +574,94 @@
             "name": "Thursday Night",
             "is_day": false,
             "temp_f": 23,
-            "short": "Partly Cloudy then Chance Light Snow",
-            "precip_pct": 43,
-            "wind": "SE 7 to 14 mph",
-            "icon": "https://api.weather.gov/icons/land/night/sct/snow,40?size=medium",
-            "snow_note": "New snow accumulation of less than half an inch possible."
+            "short": "Mostly Clear then Chance Light Snow",
+            "precip_pct": 30,
+            "wind": "SE 6 to 13 mph",
+            "icon": "https://api.weather.gov/icons/land/night/few/snow,30?size=medium",
+            "snow_note": null
           },
           {
             "name": "Friday",
             "is_day": true,
-            "temp_f": 28,
+            "temp_f": 26,
             "short": "Light Snow",
-            "precip_pct": 90,
-            "wind": "W 5 to 12 mph",
+            "precip_pct": 94,
+            "wind": "W 5 to 10 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium",
             "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Friday Night",
             "is_day": false,
-            "temp_f": 13,
-            "short": "Light Snow Likely",
-            "precip_pct": 68,
-            "wind": "W 5 to 8 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium",
-            "snow_note": "New snow accumulation of 2 to 4 inches possible."
+            "temp_f": 14,
+            "short": "Light Snow",
+            "precip_pct": 78,
+            "wind": "W 7 to 10 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,80?size=medium",
+            "snow_note": "New snow accumulation of 3 to 7 inches possible."
           },
           {
             "name": "Saturday",
             "is_day": true,
-            "temp_f": 19,
-            "short": "Light Snow Likely",
-            "precip_pct": 57,
-            "wind": "W 3 to 7 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,50?size=medium",
-            "snow_note": "New snow accumulation of around one inch possible."
+            "temp_f": 17,
+            "short": "Light Snow",
+            "precip_pct": 78,
+            "wind": "W 5 to 8 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,60?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Saturday Night",
             "is_day": false,
-            "temp_f": 8,
-            "short": "Slight Chance Light Snow then Mostly Cloudy",
-            "precip_pct": 15,
-            "wind": "SSE 5 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,20/cold?size=medium",
+            "temp_f": 9,
+            "short": "Chance Light Snow",
+            "precip_pct": 30,
+            "wind": "SSW 7 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,20?size=medium",
             "snow_note": "New snow accumulation of less than half an inch possible."
           },
           {
             "name": "Sunday",
             "is_day": true,
-            "temp_f": 21,
-            "short": "Chance Light Snow",
-            "precip_pct": 45,
-            "wind": "SSW 7 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,50?size=medium",
-            "snow_note": null
+            "temp_f": 18,
+            "short": "Light Snow Likely",
+            "precip_pct": 67,
+            "wind": "SSW 9 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,70?size=medium",
+            "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Sunday Night",
             "is_day": false,
-            "temp_f": 16,
-            "short": "Chance Light Snow",
-            "precip_pct": 47,
-            "wind": "SSW 7 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium",
-            "snow_note": "New snow accumulation of around one inch possible."
+            "temp_f": 14,
+            "short": "Light Snow Likely",
+            "precip_pct": 67,
+            "wind": "SSW 9 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,50?size=medium",
+            "snow_note": "New snow accumulation of 3 to 5 inches possible."
           },
           {
             "name": "Monday",
             "is_day": true,
-            "temp_f": 26,
+            "temp_f": 21,
             "short": "Chance Light Snow",
-            "precip_pct": 35,
-            "wind": "SSW 6 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium",
-            "snow_note": "New snow accumulation of less than one inch possible."
+            "precip_pct": 28,
+            "wind": "SW 7 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,20?size=medium",
+            "snow_note": "New snow accumulation of around one inch possible."
+          },
+          {
+            "name": "Monday Night",
+            "is_day": false,
+            "temp_f": 16,
+            "short": "Chance Light Snow",
+            "precip_pct": 36,
+            "wind": "SSW 6 to 9 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,40?size=medium",
+            "snow_note": "New snow accumulation of around one inch possible."
           }
         ],
-        "updated": "2026-12-08T06:31:19+00:00",
+        "updated": "2026-12-08T18:31:26+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.9746&lon=-111.8097"
       },
       "status": "ok"
@@ -675,11 +675,11 @@
         "longitude": -111.6585
       },
       "math_7d": {
-        "start": "2026-11-30 23:00",
-        "end": "2026-12-07 23:00",
+        "start": "2026-12-01 12:00",
+        "end": "2026-12-08 12:00",
         "threshold_in": 3.0,
-        "start_depth_in": 24.0,
-        "end_depth_in": 34.0,
+        "start_depth_in": 22.0,
+        "end_depth_in": 35.0,
         "steps": [
           {
             "t": "2026-12-04 03:00",
@@ -722,68 +722,64 @@
             "from": 38.0,
             "to": 41.0,
             "gain": 3.0
+          },
+          {
+            "t": "2026-12-08 11:00",
+            "from": 33.0,
+            "to": 36.0,
+            "gain": 3.0
           }
         ]
       },
-      "as_of": "2026-12-07 23:00",
-      "current_snow_depth_in": 34.0,
-      "current_snow_depth_as_of": "2026-12-07 23:00",
+      "as_of": "2026-12-08 12:00",
+      "current_snow_depth_in": 35.0,
+      "current_snow_depth_as_of": "2026-12-08 12:00",
       "periods": {
         "last_12h": {
-          "snowfall_in": 0,
-          "high_f": 33.6,
-          "low_f": 16.7,
-          "snow_density_pct": null
+          "snowfall_in": 3.0,
+          "high_f": 25.9,
+          "low_f": 11.3,
+          "snow_density_pct": 10.0
         },
         "last_24h": {
-          "snowfall_in": 0,
+          "snowfall_in": 3.0,
           "high_f": 33.6,
-          "low_f": 16.7,
-          "snow_density_pct": null
+          "low_f": 11.3,
+          "snow_density_pct": 10.0
         },
         "last_48h": {
-          "snowfall_in": 0,
+          "snowfall_in": 3.0,
           "high_f": 33.6,
-          "low_f": 16.7
+          "low_f": 11.3
         },
         "last_7d": {
-          "snowfall_in": 21.0,
+          "snowfall_in": 24.0,
           "high_f": 38.8,
-          "low_f": 16.7
+          "low_f": 11.3
         }
       },
-      "updated_utc": "2026-12-08T08:13:34Z",
+      "updated_utc": "2026-12-08T20:33:35Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
-            "is_day": false,
-            "temp_f": 11,
-            "short": "Mostly Clear",
-            "precip_pct": 0,
-            "wind": "NNW 2 mph",
-            "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-            "snow_note": null
-          },
-          {
-            "name": "Tuesday",
+            "name": "This Afternoon",
             "is_day": true,
             "temp_f": 25,
             "short": "Sunny",
-            "precip_pct": 2,
-            "wind": "NNW 3 mph",
+            "precip_pct": 1,
+            "wind": "NW 5 mph",
             "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
             "snow_note": null
           },
           {
-            "name": "Tuesday Night",
+            "name": "Tonight",
             "is_day": false,
-            "temp_f": 16,
-            "short": "Mostly Clear",
-            "precip_pct": 4,
+            "temp_f": 17,
+            "short": "Partly Cloudy",
+            "precip_pct": 3,
             "wind": "WNW 2 to 6 mph",
-            "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+            "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
             "snow_note": null
           },
           {
@@ -791,18 +787,18 @@
             "is_day": true,
             "temp_f": 31,
             "short": "Mostly Sunny",
-            "precip_pct": 4,
-            "wind": "W 1 to 6 mph",
+            "precip_pct": 3,
+            "wind": "WNW 2 to 6 mph",
             "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
             "snow_note": null
           },
           {
             "name": "Wednesday Night",
             "is_day": false,
-            "temp_f": 19,
+            "temp_f": 20,
             "short": "Mostly Clear",
             "precip_pct": 0,
-            "wind": "SSW 1 to 5 mph",
+            "wind": "S 2 to 6 mph",
             "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
             "snow_note": null
           },
@@ -812,7 +808,7 @@
             "temp_f": 38,
             "short": "Sunny",
             "precip_pct": 0,
-            "wind": "S 3 to 7 mph",
+            "wind": "SSE 7 mph",
             "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
             "snow_note": null
           },
@@ -821,17 +817,17 @@
             "is_day": false,
             "temp_f": 24,
             "short": "Mostly Clear then Slight Chance Light Snow",
-            "precip_pct": 24,
-            "wind": "S 7 to 15 mph",
+            "precip_pct": 20,
+            "wind": "SSE 7 to 15 mph",
             "icon": "https://api.weather.gov/icons/land/night/few/snow,20?size=medium",
             "snow_note": null
           },
           {
             "name": "Friday",
             "is_day": true,
-            "temp_f": 31,
+            "temp_f": 28,
             "short": "Light Snow",
-            "precip_pct": 75,
+            "precip_pct": 79,
             "wind": "W 8 to 13 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium",
             "snow_note": "New snow accumulation of 1 to 3 inches possible."
@@ -841,63 +837,73 @@
             "is_day": false,
             "temp_f": 10,
             "short": "Light Snow Likely",
-            "precip_pct": 64,
-            "wind": "WNW 5 to 10 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium",
-            "snow_note": "New snow accumulation of 2 to 4 inches possible."
+            "precip_pct": 68,
+            "wind": "WNW 7 to 12 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium",
+            "snow_note": "New snow accumulation of 3 to 5 inches possible."
           },
           {
             "name": "Saturday",
             "is_day": true,
-            "temp_f": 20,
-            "short": "Chance Light Snow",
-            "precip_pct": 51,
-            "wind": "W 6 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium",
-            "snow_note": "New snow accumulation of 1 to 2 inches possible."
+            "temp_f": 19,
+            "short": "Light Snow Likely",
+            "precip_pct": 59,
+            "wind": "W 7 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Saturday Night",
             "is_day": false,
             "temp_f": 5,
-            "short": "Slight Chance Light Snow then Mostly Cloudy",
-            "precip_pct": 18,
-            "wind": "SW 5 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,20/cold?size=medium",
-            "snow_note": "New snow accumulation of less than half an inch possible."
+            "short": "Chance Light Snow then Mostly Cloudy",
+            "precip_pct": 33,
+            "wind": "WSW 5 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,30/cold?size=medium",
+            "snow_note": "New snow accumulation of less than one inch possible."
           },
           {
             "name": "Sunday",
             "is_day": true,
-            "temp_f": 22,
-            "short": "Chance Light Snow",
-            "precip_pct": 45,
-            "wind": "SSW 5 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,50?size=medium",
-            "snow_note": "New snow accumulation of less than half an inch possible."
+            "temp_f": 21,
+            "short": "Snow Likely",
+            "precip_pct": 72,
+            "wind": "SSW 6 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,70?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Sunday Night",
             "is_day": false,
-            "temp_f": 14,
-            "short": "Chance Light Snow",
-            "precip_pct": 53,
-            "wind": "SW 6 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium",
-            "snow_note": "New snow accumulation of 1 to 3 inches possible."
+            "temp_f": 12,
+            "short": "Snow Likely",
+            "precip_pct": 72,
+            "wind": "SW 7 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium",
+            "snow_note": "New snow accumulation of 4 to 6 inches possible."
           },
           {
             "name": "Monday",
             "is_day": true,
-            "temp_f": 27,
+            "temp_f": 23,
             "short": "Chance Light Snow",
-            "precip_pct": 40,
-            "wind": "SW 6 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium",
+            "precip_pct": 32,
+            "wind": "WSW 6 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,20?size=medium",
+            "snow_note": "New snow accumulation of less than one inch possible."
+          },
+          {
+            "name": "Monday Night",
+            "is_day": false,
+            "temp_f": 15,
+            "short": "Chance Light Snow",
+            "precip_pct": 36,
+            "wind": "SW 7 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,40?size=medium",
             "snow_note": "New snow accumulation of around one inch possible."
           }
         ],
-        "updated": "2026-12-08T06:31:19+00:00",
+        "updated": "2026-12-08T18:31:26+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.5691&lon=-111.6585"
       },
       "status": "ok"
@@ -911,11 +917,11 @@
         "longitude": -110.9487
       },
       "math_7d": {
-        "start": "2026-11-30 23:00",
-        "end": "2026-12-07 23:00",
+        "start": "2026-12-01 12:00",
+        "end": "2026-12-08 12:00",
         "threshold_in": 3.0,
-        "start_depth_in": 12.0,
-        "end_depth_in": 23.0,
+        "start_depth_in": 13.0,
+        "end_depth_in": 22.0,
         "steps": [
           {
             "t": "2026-12-04 13:00",
@@ -955,26 +961,26 @@
           }
         ]
       },
-      "as_of": "2026-12-07 23:00",
-      "current_snow_depth_in": 23.0,
-      "current_snow_depth_as_of": "2026-12-07 23:00",
+      "as_of": "2026-12-08 12:00",
+      "current_snow_depth_in": 22.0,
+      "current_snow_depth_as_of": "2026-12-08 12:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0,
-          "high_f": 28.4,
+          "high_f": 22.3,
           "low_f": 7.9,
           "snow_density_pct": null
         },
         "last_24h": {
           "snowfall_in": 0,
           "high_f": 28.4,
-          "low_f": 5.7,
+          "low_f": 7.9,
           "snow_density_pct": null
         },
         "last_48h": {
           "snowfall_in": 0,
           "high_f": 28.4,
-          "low_f": 1.8
+          "low_f": 4.8
         },
         "last_7d": {
           "snowfall_in": 19.0,
@@ -982,37 +988,27 @@
           "low_f": 1.8
         }
       },
-      "updated_utc": "2026-12-08T08:13:35Z",
+      "updated_utc": "2026-12-08T20:33:36Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
-            "is_day": false,
-            "temp_f": 5,
-            "short": "Mostly Clear",
-            "precip_pct": 0,
-            "wind": "N 8 mph",
-            "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
-            "snow_note": null
-          },
-          {
-            "name": "Tuesday",
+            "name": "This Afternoon",
             "is_day": true,
             "temp_f": 24,
             "short": "Sunny",
-            "precip_pct": 2,
-            "wind": "N 8 to 12 mph",
+            "precip_pct": 1,
+            "wind": "NNW 10 to 14 mph",
             "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
             "snow_note": null
           },
           {
-            "name": "Tuesday Night",
+            "name": "Tonight",
             "is_day": false,
-            "temp_f": 12,
+            "temp_f": 14,
             "short": "Partly Cloudy",
-            "precip_pct": 5,
-            "wind": "NNW 9 to 18 mph",
+            "precip_pct": 8,
+            "wind": "NW 10 to 17 mph",
             "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
             "snow_note": null
           },
@@ -1021,18 +1017,18 @@
             "is_day": true,
             "temp_f": 25,
             "short": "Mostly Sunny",
-            "precip_pct": 10,
-            "wind": "NW 9 to 18 mph",
+            "precip_pct": 8,
+            "wind": "NW 13 to 17 mph",
             "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
             "snow_note": null
           },
           {
             "name": "Wednesday Night",
             "is_day": false,
-            "temp_f": 14,
+            "temp_f": 15,
             "short": "Partly Cloudy",
             "precip_pct": 2,
-            "wind": "WNW 5 to 10 mph",
+            "wind": "WNW 5 to 13 mph",
             "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
             "snow_note": null
           },
@@ -1051,83 +1047,93 @@
             "is_day": false,
             "temp_f": 17,
             "short": "Mostly Clear then Slight Chance Light Snow",
-            "precip_pct": 19,
-            "wind": "S 8 to 15 mph",
+            "precip_pct": 20,
+            "wind": "S 8 to 14 mph",
             "icon": "https://api.weather.gov/icons/land/night/few/snow,20?size=medium",
             "snow_note": null
           },
           {
             "name": "Friday",
             "is_day": true,
-            "temp_f": 25,
+            "temp_f": 23,
             "short": "Light Snow",
-            "precip_pct": 79,
-            "wind": "WSW 14 to 20 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium",
+            "precip_pct": 86,
+            "wind": "WSW 12 to 21 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium",
             "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Friday Night",
             "is_day": false,
-            "temp_f": 3,
+            "temp_f": 4,
             "short": "Light Snow Likely",
-            "precip_pct": 57,
-            "wind": "WNW 9 to 22 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,50?size=medium",
-            "snow_note": "New snow accumulation of 2 to 4 inches possible."
+            "precip_pct": 58,
+            "wind": "WNW 12 to 22 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium",
+            "snow_note": "New snow accumulation of 3 to 5 inches possible."
           },
           {
             "name": "Saturday",
             "is_day": true,
-            "temp_f": 11,
-            "short": "Chance Light Snow",
-            "precip_pct": 50,
-            "wind": "WNW 8 to 15 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium",
-            "snow_note": "New snow accumulation of around one inch possible."
+            "temp_f": 10,
+            "short": "Light Snow Likely",
+            "precip_pct": 55,
+            "wind": "WNW 9 to 16 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium",
+            "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Saturday Night",
             "is_day": false,
-            "temp_f": -2,
-            "short": "Slight Chance Light Snow then Partly Cloudy",
-            "precip_pct": 20,
-            "wind": "WNW 6 to 10 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,20/cold?size=medium",
+            "temp_f": -3,
+            "short": "Chance Light Snow",
+            "precip_pct": 29,
+            "wind": "WNW 8 to 13 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,20?size=medium",
             "snow_note": "New snow accumulation of less than half an inch possible."
           },
           {
             "name": "Sunday",
             "is_day": true,
-            "temp_f": 17,
-            "short": "Light Snow Likely",
-            "precip_pct": 55,
-            "wind": "WSW 7 to 13 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,60?size=medium",
-            "snow_note": "New snow accumulation of less than half an inch possible."
+            "temp_f": 14,
+            "short": "Light Snow",
+            "precip_pct": 78,
+            "wind": "W 9 to 15 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,80?size=medium",
+            "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Sunday Night",
             "is_day": false,
-            "temp_f": 9,
-            "short": "Light Snow Likely",
-            "precip_pct": 59,
-            "wind": "W 12 to 20 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium",
-            "snow_note": "New snow accumulation of 1 to 2 inches possible."
+            "temp_f": 6,
+            "short": "Light Snow",
+            "precip_pct": 78,
+            "wind": "W 14 to 18 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,60?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Monday",
             "is_day": true,
-            "temp_f": 22,
+            "temp_f": 18,
             "short": "Chance Light Snow",
-            "precip_pct": 42,
-            "wind": "W 13 to 20 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium",
-            "snow_note": "New snow accumulation of less than one inch possible."
+            "precip_pct": 35,
+            "wind": "W 14 to 18 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,30?size=medium",
+            "snow_note": "New snow accumulation of less than half an inch possible."
+          },
+          {
+            "name": "Monday Night",
+            "is_day": false,
+            "temp_f": 9,
+            "short": "Chance Light Snow",
+            "precip_pct": 36,
+            "wind": "W 13 to 17 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,40?size=medium",
+            "snow_note": "New snow accumulation of around one inch possible."
           }
         ],
-        "updated": "2026-12-08T06:31:19+00:00",
+        "updated": "2026-12-08T18:31:26+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.6780&lon=-110.9487"
       },
       "status": "ok"
@@ -1141,102 +1147,99 @@
         "longitude": -110.0578
       },
       "math_7d": {
-        "start": "2026-11-30 23:00",
-        "end": "2026-12-07 23:00",
+        "start": "2026-12-01 12:00",
+        "end": "2026-12-08 12:00",
         "threshold_in": 3.0,
-        "start_depth_in": 24.0,
-        "end_depth_in": 24.0,
-        "steps": []
+        "start_depth_in": 23.0,
+        "end_depth_in": 25.0,
+        "steps": [
+          {
+            "t": "2026-12-08 07:00",
+            "from": 23.0,
+            "to": 26.0,
+            "gain": 3.0
+          }
+        ]
       },
-      "as_of": "2026-12-07 23:00",
-      "current_snow_depth_in": 24.0,
-      "current_snow_depth_as_of": "2026-12-07 23:00",
+      "as_of": "2026-12-08 12:00",
+      "current_snow_depth_in": 25.0,
+      "current_snow_depth_as_of": "2026-12-08 12:00",
       "periods": {
         "last_12h": {
-          "snowfall_in": 0,
-          "high_f": 22.3,
-          "low_f": 10.8,
+          "snowfall_in": 3.0,
+          "high_f": 17.1,
+          "low_f": 8.2,
           "snow_density_pct": null
         },
         "last_24h": {
-          "snowfall_in": 0,
+          "snowfall_in": 3.0,
           "high_f": 22.3,
-          "low_f": 6.3,
+          "low_f": 8.2,
           "snow_density_pct": null
         },
         "last_48h": {
-          "snowfall_in": 0,
+          "snowfall_in": 3.0,
           "high_f": 23.2,
-          "low_f": 3.4
+          "low_f": 6.3
         },
         "last_7d": {
-          "snowfall_in": 0,
+          "snowfall_in": 3.0,
           "high_f": 30.6,
           "low_f": 3.4
         }
       },
-      "updated_utc": "2026-12-08T08:13:36Z",
+      "updated_utc": "2026-12-08T20:33:36Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
-            "is_day": false,
-            "temp_f": 7,
-            "short": "Mostly Cloudy",
-            "precip_pct": 0,
-            "wind": "W 6 mph",
-            "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
-            "snow_note": null
-          },
-          {
-            "name": "Tuesday",
+            "name": "This Afternoon",
             "is_day": true,
-            "temp_f": 16,
-            "short": "Partly Sunny",
-            "precip_pct": 2,
-            "wind": "W 5 to 8 mph",
+            "temp_f": 17,
+            "short": "Mostly Cloudy",
+            "precip_pct": 1,
+            "wind": "WNW 8 mph",
             "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-            "snow_note": null
+            "snow_note": "New snow accumulation of less than half an inch possible."
           },
           {
-            "name": "Tuesday Night",
+            "name": "Tonight",
             "is_day": false,
-            "temp_f": 14,
-            "short": "Chance Snow Showers",
-            "precip_pct": 51,
-            "wind": "W 5 to 21 mph",
+            "temp_f": 15,
+            "short": "Snow Showers Likely",
+            "precip_pct": 52,
+            "wind": "W 6 to 20 mph",
             "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,50?size=medium",
-            "snow_note": "New snow accumulation of less than one inch possible."
+            "snow_note": "New snow accumulation of 1 to 2 inches possible."
           },
           {
             "name": "Wednesday",
             "is_day": true,
             "temp_f": 20,
-            "short": "Chance Snow Showers then Mostly Cloudy",
-            "precip_pct": 25,
-            "wind": "WNW 9 to 21 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,30/wind_bkn?size=medium",
-            "snow_note": "New snow accumulation of less than half an inch possible."
+            "short": "Chance Snow Showers then Partly Sunny",
+            "precip_pct": 29,
+            "wind": "W 10 to 20 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,30/bkn?size=medium",
+            "snow_note": "New snow accumulation of less than one inch possible."
           },
           {
             "name": "Wednesday Night",
             "is_day": false,
-            "temp_f": 17,
-            "short": "Chance Snow Showers",
-            "precip_pct": 26,
-            "wind": "W 8 to 12 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium",
-            "snow_note": null
+            "temp_f": 20,
+            "short": "Mostly Cloudy then Slight Chance Snow Showers",
+            "precip_pct": 20,
+            "wind": "W 9 to 13 mph",
+            "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium",
+            "snow_note": "New snow accumulation of less than half an inch possible."
           },
           {
             "name": "Thursday",
             "is_day": true,
             "temp_f": 27,
             "short": "Slight Chance Snow Showers then Partly Sunny",
-            "precip_pct": 19,
-            "wind": "WSW 5 to 8 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,20/bkn?size=medium",
+            "precip_pct": 8,
+            "wind": "WSW 5 to 9 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow/bkn?size=medium",
             "snow_note": null
           },
           {
@@ -1244,9 +1247,9 @@
             "is_day": false,
             "temp_f": 14,
             "short": "Partly Cloudy then Snow Showers",
-            "precip_pct": 88,
-            "wind": "SW 6 to 16 mph",
-            "icon": "https://api.weather.gov/icons/land/night/sct/snow,90?size=medium",
+            "precip_pct": 78,
+            "wind": "SW 6 to 15 mph",
+            "icon": "https://api.weather.gov/icons/land/night/sct/snow,80?size=medium",
             "snow_note": "New snow accumulation of 1 to 2 inches possible."
           },
           {
@@ -1255,72 +1258,82 @@
             "temp_f": 20,
             "short": "Snow Showers",
             "precip_pct": 99,
-            "wind": "W 14 to 20 mph",
+            "wind": "WSW 14 to 18 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium",
-            "snow_note": "New snow accumulation of 3 to 5 inches possible."
+            "snow_note": "New snow accumulation of 3 to 7 inches possible."
           },
           {
             "name": "Friday Night",
             "is_day": false,
-            "temp_f": 4,
+            "temp_f": 5,
             "short": "Snow Showers",
-            "precip_pct": 98,
-            "wind": "WNW 8 to 14 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,60?size=medium",
-            "snow_note": "New snow accumulation of 1 to 3 inches possible."
+            "precip_pct": 99,
+            "wind": "WNW 9 to 14 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,70?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Saturday",
             "is_day": true,
-            "temp_f": 8,
+            "temp_f": 7,
             "short": "Snow Showers Likely",
-            "precip_pct": 62,
-            "wind": "WNW 8 to 12 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium",
+            "precip_pct": 60,
+            "wind": "WNW 9 to 13 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,50?size=medium",
             "snow_note": "New snow accumulation of around one inch possible."
           },
           {
             "name": "Saturday Night",
             "is_day": false,
-            "temp_f": -1,
+            "temp_f": 0,
             "short": "Chance Snow Showers",
-            "precip_pct": 34,
-            "wind": "W 9 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,20?size=medium",
-            "snow_note": "New snow accumulation of less than one inch possible."
+            "precip_pct": 37,
+            "wind": "W 13 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,20?size=medium",
+            "snow_note": "New snow accumulation of less than half an inch possible."
           },
           {
             "name": "Sunday",
             "is_day": true,
-            "temp_f": 12,
+            "temp_f": 9,
             "short": "Snow Showers",
-            "precip_pct": 80,
-            "wind": "W 12 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,80?size=medium",
-            "snow_note": "New snow accumulation of around one inch possible."
+            "precip_pct": 76,
+            "wind": "W 13 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,80?size=medium",
+            "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Sunday Night",
             "is_day": false,
-            "temp_f": 8,
+            "temp_f": 6,
             "short": "Snow Showers",
-            "precip_pct": 80,
-            "wind": "W 10 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,70?size=medium",
-            "snow_note": "New snow accumulation of 1 to 3 inches possible."
+            "precip_pct": 76,
+            "wind": "W 12 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,50?size=medium",
+            "snow_note": "New snow accumulation of 1 to 2 inches possible."
           },
           {
             "name": "Monday",
             "is_day": true,
-            "temp_f": 16,
+            "temp_f": 14,
+            "short": "Chance Snow Showers",
+            "precip_pct": 51,
+            "wind": "W 12 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium",
+            "snow_note": "New snow accumulation of 1 to 3 inches possible."
+          },
+          {
+            "name": "Monday Night",
+            "is_day": false,
+            "temp_f": 10,
             "short": "Snow Showers Likely",
             "precip_pct": 68,
-            "wind": "W 12 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,70?size=medium",
-            "snow_note": "New snow accumulation of 1 to 3 inches possible."
+            "wind": "W 12 to 15 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium",
+            "snow_note": "New snow accumulation of 3 to 5 inches possible."
           }
         ],
-        "updated": "2026-12-08T07:47:13+00:00",
+        "updated": "2026-12-08T19:47:07+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=43.7490&lon=-110.0578"
       },
       "status": "ok"
@@ -1334,8 +1347,8 @@
         "longitude": -112.8385
       },
       "math_7d": {
-        "start": "2026-11-30 23:00",
-        "end": "2026-12-07 23:00",
+        "start": "2026-12-01 12:00",
+        "end": "2026-12-08 12:00",
         "threshold_in": 3.0,
         "start_depth_in": 31.0,
         "end_depth_in": 41.0,
@@ -1372,25 +1385,25 @@
           }
         ]
       },
-      "as_of": "2026-12-07 23:00",
+      "as_of": "2026-12-08 12:00",
       "current_snow_depth_in": 41.0,
-      "current_snow_depth_as_of": "2026-12-07 23:00",
+      "current_snow_depth_as_of": "2026-12-08 12:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0,
-          "high_f": 19.0,
-          "low_f": 7.2,
+          "high_f": 27.3,
+          "low_f": 9.0,
           "snow_density_pct": null
         },
         "last_24h": {
           "snowfall_in": 0,
-          "high_f": 19.0,
-          "low_f": 0.7,
+          "high_f": 27.3,
+          "low_f": 7.2,
           "snow_density_pct": null
         },
         "last_48h": {
           "snowfall_in": 0,
-          "high_f": 19.0,
+          "high_f": 27.3,
           "low_f": 0.7
         },
         "last_7d": {
@@ -1399,57 +1412,47 @@
           "low_f": 0.7
         }
       },
-      "updated_utc": "2026-12-08T08:13:36Z",
+      "updated_utc": "2026-12-08T20:33:36Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
-            "is_day": false,
-            "temp_f": 10,
-            "short": "Clear",
-            "precip_pct": 0,
-            "wind": "NNE 10 to 22 mph",
-            "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
-            "snow_note": null
-          },
-          {
-            "name": "Tuesday",
+            "name": "This Afternoon",
             "is_day": true,
             "temp_f": 26,
             "short": "Sunny",
             "precip_pct": 0,
-            "wind": "N 8 to 22 mph",
-            "icon": "https://api.weather.gov/icons/land/day/wind_skc?size=medium",
+            "wind": "NNE 8 to 17 mph",
+            "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
             "snow_note": null
           },
           {
-            "name": "Tuesday Night",
+            "name": "Tonight",
             "is_day": false,
-            "temp_f": 16,
-            "short": "Mostly Clear",
+            "temp_f": 18,
+            "short": "Clear",
             "precip_pct": 0,
-            "wind": "N 15 to 22 mph",
-            "icon": "https://api.weather.gov/icons/land/night/wind_few?size=medium",
+            "wind": "NNE 17 to 21 mph",
+            "icon": "https://api.weather.gov/icons/land/night/wind_skc?size=medium",
             "snow_note": null
           },
           {
             "name": "Wednesday",
             "is_day": true,
-            "temp_f": 33,
+            "temp_f": 34,
             "short": "Sunny",
             "precip_pct": 0,
-            "wind": "N 6 to 22 mph",
-            "icon": "https://api.weather.gov/icons/land/day/wind_skc?size=medium",
+            "wind": "NNE 6 to 20 mph",
+            "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
             "snow_note": null
           },
           {
             "name": "Wednesday Night",
             "is_day": false,
-            "temp_f": 19,
+            "temp_f": 21,
             "short": "Clear",
             "precip_pct": 0,
-            "wind": "NNW 5 to 10 mph",
+            "wind": "NNW 3 to 9 mph",
             "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
             "snow_note": null
           },
@@ -1466,85 +1469,95 @@
           {
             "name": "Thursday Night",
             "is_day": false,
-            "temp_f": 19,
+            "temp_f": 20,
             "short": "Clear",
             "precip_pct": 0,
-            "wind": "WNW 2 to 9 mph",
+            "wind": "W 2 to 8 mph",
             "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
             "snow_note": null
           },
           {
             "name": "Friday",
             "is_day": true,
-            "temp_f": 31,
+            "temp_f": 30,
             "short": "Sunny",
-            "precip_pct": 4,
-            "wind": "WSW 9 to 13 mph",
+            "precip_pct": 3,
+            "wind": "WSW 8 to 12 mph",
             "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
             "snow_note": null
           },
           {
             "name": "Friday Night",
             "is_day": false,
-            "temp_f": 10,
-            "short": "Partly Cloudy",
-            "precip_pct": 4,
-            "wind": "NW 9 to 18 mph",
+            "temp_f": 8,
+            "short": "Mostly Clear",
+            "precip_pct": 3,
+            "wind": "NW 12 to 20 mph",
             "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
             "snow_note": null
           },
           {
             "name": "Saturday",
             "is_day": true,
-            "temp_f": 20,
-            "short": "Sunny",
-            "precip_pct": 0,
-            "wind": "NW 5 to 12 mph",
-            "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+            "temp_f": 18,
+            "short": "Mostly Sunny",
+            "precip_pct": 1,
+            "wind": "NNW 7 to 16 mph",
+            "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
             "snow_note": null
           },
           {
             "name": "Saturday Night",
             "is_day": false,
-            "temp_f": 5,
+            "temp_f": 4,
             "short": "Mostly Clear",
             "precip_pct": 0,
-            "wind": "NNW 7 to 16 mph",
+            "wind": "NNW 10 to 21 mph",
             "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
             "snow_note": null
           },
           {
             "name": "Sunday",
             "is_day": true,
-            "temp_f": 24,
-            "short": "Sunny",
-            "precip_pct": 4,
-            "wind": "NW 5 to 15 mph",
-            "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+            "temp_f": 22,
+            "short": "Sunny then Slight Chance Light Snow",
+            "precip_pct": 15,
+            "wind": "NW 6 to 17 mph",
+            "icon": "https://api.weather.gov/icons/land/day/few/snow,20?size=medium",
             "snow_note": null
           },
           {
             "name": "Sunday Night",
             "is_day": false,
-            "temp_f": 12,
-            "short": "Partly Cloudy",
-            "precip_pct": 6,
-            "wind": "NW 6 to 23 mph",
-            "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=medium",
+            "temp_f": 10,
+            "short": "Slight Chance Light Snow",
+            "precip_pct": 17,
+            "wind": "NW 8 to 33 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium",
             "snow_note": null
           },
           {
             "name": "Monday",
             "is_day": true,
-            "temp_f": 27,
+            "temp_f": 23,
             "short": "Sunny",
             "precip_pct": 3,
-            "wind": "NNW 7 to 23 mph",
+            "wind": "NNW 12 to 33 mph",
             "icon": "https://api.weather.gov/icons/land/day/wind_few?size=medium",
+            "snow_note": null
+          },
+          {
+            "name": "Monday Night",
+            "is_day": false,
+            "temp_f": 14,
+            "short": "Mostly Clear",
+            "precip_pct": 1,
+            "wind": "NNW 12 to 17 mph",
+            "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
             "snow_note": null
           }
         ],
-        "updated": "2026-12-08T06:31:19+00:00",
+        "updated": "2026-12-08T18:31:26+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=37.5693&lon=-112.8385"
       },
       "status": "ok"
@@ -1559,8 +1572,8 @@
         "longitude": -110.6099
       },
       "math_7d": {
-        "start": "2026-11-30 23:00",
-        "end": "2026-12-07 23:00",
+        "start": "2026-12-01 12:00",
+        "end": "2026-12-08 12:00",
         "threshold_in": 3.0,
         "start_depth_in": 24.0,
         "end_depth_in": 22.0,
@@ -1573,20 +1586,20 @@
           }
         ]
       },
-      "as_of": "2026-12-07 23:00",
+      "as_of": "2026-12-08 12:00",
       "current_snow_depth_in": 22.0,
-      "current_snow_depth_as_of": "2026-12-07 23:00",
+      "current_snow_depth_as_of": "2026-12-08 12:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0,
-          "high_f": 19.0,
-          "low_f": 13.8,
+          "high_f": 17.6,
+          "low_f": 12.6,
           "snow_density_pct": null
         },
         "last_24h": {
           "snowfall_in": 0,
           "high_f": 19.0,
-          "low_f": 6.1,
+          "low_f": 12.6,
           "snow_density_pct": null
         },
         "last_48h": {
@@ -1600,78 +1613,68 @@
           "low_f": 6.1
         }
       },
-      "updated_utc": "2026-12-08T08:13:36Z",
+      "updated_utc": "2026-12-08T20:33:36Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
-            "is_day": false,
-            "temp_f": 9,
-            "short": "Patchy Fog",
-            "precip_pct": 0,
-            "wind": "NW 13 mph",
-            "icon": "https://api.weather.gov/icons/land/night/fog?size=medium",
-            "snow_note": null
-          },
-          {
-            "name": "Tuesday",
+            "name": "This Afternoon",
             "is_day": true,
             "temp_f": 20,
-            "short": "Patchy Fog then Partly Sunny",
-            "precip_pct": 3,
-            "wind": "NW 9 to 13 mph",
-            "icon": "https://api.weather.gov/icons/land/day/fog/bkn?size=medium",
+            "short": "Partly Sunny",
+            "precip_pct": 0,
+            "wind": "WNW 9 mph",
+            "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
             "snow_note": null
           },
           {
-            "name": "Tuesday Night",
+            "name": "Tonight",
             "is_day": false,
             "temp_f": 15,
             "short": "Chance Snow Showers",
-            "precip_pct": 41,
-            "wind": "W 10 to 24 mph",
+            "precip_pct": 42,
+            "wind": "W 10 to 23 mph",
             "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,40?size=medium",
-            "snow_note": "New snow accumulation of less than half an inch possible."
+            "snow_note": "New snow accumulation of 1 to 2 inches possible."
           },
           {
             "name": "Wednesday",
             "is_day": true,
             "temp_f": 23,
-            "short": "Snow Showers Likely",
-            "precip_pct": 61,
-            "wind": "W 12 to 23 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,20?size=medium",
-            "snow_note": "New snow accumulation of less than half an inch possible."
+            "short": "Chance Snow Showers",
+            "precip_pct": 34,
+            "wind": "WNW 12 to 23 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,30/snow?size=medium",
+            "snow_note": "New snow accumulation of less than one inch possible."
           },
           {
             "name": "Wednesday Night",
             "is_day": false,
-            "temp_f": 19,
-            "short": "Chance Snow Showers",
-            "precip_pct": 28,
-            "wind": "W 10 to 15 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium",
+            "temp_f": 20,
+            "short": "Slight Chance Snow Showers",
+            "precip_pct": 19,
+            "wind": "W 10 to 17 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow/snow,20?size=medium",
             "snow_note": null
           },
           {
             "name": "Thursday",
             "is_day": true,
             "temp_f": 31,
-            "short": "Partly Sunny",
-            "precip_pct": 12,
+            "short": "Mostly Sunny",
+            "precip_pct": 3,
             "wind": "SW 6 to 9 mph",
-            "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+            "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
             "snow_note": null
           },
           {
             "name": "Thursday Night",
             "is_day": false,
-            "temp_f": 16,
-            "short": "Partly Cloudy then Snow Showers",
-            "precip_pct": 86,
-            "wind": "SSW 7 to 14 mph",
-            "icon": "https://api.weather.gov/icons/land/night/sct/snow,90?size=medium",
+            "temp_f": 15,
+            "short": "Partly Cloudy then Snow Showers Likely",
+            "precip_pct": 72,
+            "wind": "S 8 to 16 mph",
+            "icon": "https://api.weather.gov/icons/land/night/sct/snow,70?size=medium",
             "snow_note": "New snow accumulation of less than one inch possible."
           },
           {
@@ -1680,7 +1683,7 @@
             "temp_f": 21,
             "short": "Snow Showers",
             "precip_pct": 100,
-            "wind": "WSW 15 to 20 mph",
+            "wind": "WSW 17 to 21 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium",
             "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
@@ -1690,18 +1693,18 @@
             "temp_f": 8,
             "short": "Snow Showers",
             "precip_pct": 100,
-            "wind": "W 15 to 20 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,80?size=medium",
-            "snow_note": "New snow accumulation of 2 to 4 inches possible."
+            "wind": "W 15 to 21 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,90?size=medium",
+            "snow_note": "New snow accumulation of 3 to 5 inches possible."
           },
           {
             "name": "Saturday",
             "is_day": true,
-            "temp_f": 12,
+            "temp_f": 11,
             "short": "Snow Showers Likely",
-            "precip_pct": 71,
-            "wind": "W 15 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,50?size=medium",
+            "precip_pct": 69,
+            "wind": "W 16 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,40?size=medium",
             "snow_note": "New snow accumulation of around one inch possible."
           },
           {
@@ -1709,43 +1712,53 @@
             "is_day": false,
             "temp_f": 4,
             "short": "Chance Snow Showers",
-            "precip_pct": 45,
-            "wind": "W 16 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,30?size=medium",
+            "precip_pct": 44,
+            "wind": "W 16 to 21 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium",
             "snow_note": "New snow accumulation of less than one inch possible."
           },
           {
             "name": "Sunday",
             "is_day": true,
-            "temp_f": 14,
+            "temp_f": 12,
             "short": "Snow Showers",
-            "precip_pct": 78,
-            "wind": "W 12 to 16 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,80?size=medium",
-            "snow_note": "New snow accumulation of 1 to 3 inches possible."
+            "precip_pct": 80,
+            "wind": "W 14 to 21 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,80?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Sunday Night",
             "is_day": false,
-            "temp_f": 10,
+            "temp_f": 7,
             "short": "Snow Showers",
-            "precip_pct": 78,
-            "wind": "W 12 to 16 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium",
-            "snow_note": "New snow accumulation of 3 to 5 inches possible."
+            "precip_pct": 80,
+            "wind": "W 17 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,50?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Monday",
             "is_day": true,
-            "temp_f": 20,
-            "short": "Snow Showers Likely",
-            "precip_pct": 68,
-            "wind": "W 13 to 16 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,70?size=medium",
+            "temp_f": 18,
+            "short": "Chance Snow Showers",
+            "precip_pct": 50,
+            "wind": "W 14 to 17 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,50?size=medium",
             "snow_note": "New snow accumulation of 1 to 3 inches possible."
+          },
+          {
+            "name": "Monday Night",
+            "is_day": false,
+            "temp_f": 12,
+            "short": "Snow Showers Likely",
+            "precip_pct": 69,
+            "wind": "W 17 to 22 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,70?size=medium",
+            "snow_note": "New snow accumulation of 3 to 7 inches possible."
           }
         ],
-        "updated": "2026-12-08T07:47:13+00:00",
+        "updated": "2026-12-08T19:47:07+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=42.9641&lon=-110.6099"
       },
       "status": "ok"
@@ -1759,11 +1772,11 @@
         "longitude": -110.8277
       },
       "math_7d": {
-        "start": "2026-11-30 23:00",
-        "end": "2026-12-07 23:00",
+        "start": "2026-12-01 12:00",
+        "end": "2026-12-08 12:00",
         "threshold_in": 3.0,
-        "start_depth_in": 4.0,
-        "end_depth_in": 9.0,
+        "start_depth_in": 5.0,
+        "end_depth_in": 8.0,
         "steps": [
           {
             "t": "2026-12-04 15:00",
@@ -1779,73 +1792,63 @@
           }
         ]
       },
-      "as_of": "2026-12-07 23:00",
-      "current_snow_depth_in": 9.0,
-      "current_snow_depth_as_of": "2026-12-07 23:00",
+      "as_of": "2026-12-08 12:00",
+      "current_snow_depth_in": 8.0,
+      "current_snow_depth_as_of": "2026-12-08 12:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0,
-          "high_f": 30.7,
-          "low_f": -0.6,
+          "high_f": 28.2,
+          "low_f": -5.4,
           "snow_density_pct": null
         },
         "last_24h": {
           "snowfall_in": 0,
-          "high_f": 30.7,
-          "low_f": -2.7,
+          "high_f": 29.1,
+          "low_f": -5.4,
           "snow_density_pct": null
         },
         "last_48h": {
           "snowfall_in": 0,
           "high_f": 30.7,
-          "low_f": -2.7
+          "low_f": -5.4
         },
         "last_7d": {
           "snowfall_in": 6.0,
           "high_f": 43.5,
-          "low_f": -2.7
+          "low_f": -5.4
         }
       },
-      "updated_utc": "2026-12-08T08:13:37Z",
+      "updated_utc": "2026-12-08T20:33:37Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
-            "is_day": false,
-            "temp_f": 4,
-            "short": "Mostly Clear",
-            "precip_pct": 0,
-            "wind": "SW 1 mph",
-            "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
-            "snow_note": null
-          },
-          {
-            "name": "Tuesday",
+            "name": "This Afternoon",
             "is_day": true,
             "temp_f": 33,
             "short": "Sunny",
-            "precip_pct": 3,
-            "wind": "WSW 3 mph",
+            "precip_pct": 1,
+            "wind": "W 3 mph",
             "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
             "snow_note": null
           },
           {
-            "name": "Tuesday Night",
+            "name": "Tonight",
             "is_day": false,
-            "temp_f": 13,
-            "short": "Partly Cloudy",
-            "precip_pct": 6,
+            "temp_f": 16,
+            "short": "Mostly Cloudy",
+            "precip_pct": 8,
             "wind": "SW 2 to 6 mph",
-            "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+            "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
             "snow_note": null
           },
           {
             "name": "Wednesday",
             "is_day": true,
-            "temp_f": 35,
+            "temp_f": 33,
             "short": "Partly Sunny",
-            "precip_pct": 9,
+            "precip_pct": 8,
             "wind": "WSW 6 mph",
             "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
             "snow_note": null
@@ -1853,17 +1856,17 @@
           {
             "name": "Wednesday Night",
             "is_day": false,
-            "temp_f": 14,
-            "short": "Partly Cloudy",
+            "temp_f": 16,
+            "short": "Mostly Clear",
             "precip_pct": 2,
             "wind": "SSW 3 mph",
-            "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+            "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
             "snow_note": null
           },
           {
             "name": "Thursday",
             "is_day": true,
-            "temp_f": 45,
+            "temp_f": 44,
             "short": "Sunny",
             "precip_pct": 0,
             "wind": "SSW 3 mph",
@@ -1873,85 +1876,95 @@
           {
             "name": "Thursday Night",
             "is_day": false,
-            "temp_f": 22,
+            "temp_f": 21,
             "short": "Mostly Clear then Slight Chance Light Snow",
-            "precip_pct": 23,
-            "wind": "S 3 to 7 mph",
+            "precip_pct": 20,
+            "wind": "S 3 to 8 mph",
             "icon": "https://api.weather.gov/icons/land/night/few/snow,20?size=medium",
             "snow_note": null
           },
           {
             "name": "Friday",
             "is_day": true,
-            "temp_f": 35,
+            "temp_f": 33,
             "short": "Light Snow",
-            "precip_pct": 87,
-            "wind": "WSW 7 to 13 mph",
+            "precip_pct": 93,
+            "wind": "WSW 7 to 14 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium",
             "snow_note": "New snow accumulation of 1 to 2 inches possible."
           },
           {
             "name": "Friday Night",
             "is_day": false,
-            "temp_f": 3,
+            "temp_f": 5,
             "short": "Chance Light Snow",
             "precip_pct": 52,
-            "wind": "W 5 to 13 mph",
+            "wind": "W 6 to 14 mph",
             "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium",
             "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Saturday",
             "is_day": true,
-            "temp_f": 21,
+            "temp_f": 19,
             "short": "Chance Light Snow",
-            "precip_pct": 47,
-            "wind": "W 5 to 9 mph",
+            "precip_pct": 52,
+            "wind": "W 5 to 10 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium",
-            "snow_note": "New snow accumulation of less than one inch possible."
+            "snow_note": "New snow accumulation of around one inch possible."
           },
           {
             "name": "Saturday Night",
             "is_day": false,
-            "temp_f": -2,
-            "short": "Slight Chance Light Snow then Partly Cloudy",
-            "precip_pct": 17,
-            "wind": "SSW 6 mph",
+            "temp_f": -1,
+            "short": "Slight Chance Light Snow then Mostly Cloudy",
+            "precip_pct": 23,
+            "wind": "SW 7 mph",
             "icon": "https://api.weather.gov/icons/land/night/snow,20/cold?size=medium",
             "snow_note": "New snow accumulation of less than half an inch possible."
           },
           {
             "name": "Sunday",
             "is_day": true,
-            "temp_f": 27,
-            "short": "Partly Sunny then Chance Light Snow",
-            "precip_pct": 44,
-            "wind": "SW 5 to 10 mph",
-            "icon": "https://api.weather.gov/icons/land/day/bkn/snow,40?size=medium",
-            "snow_note": null
+            "temp_f": 24,
+            "short": "Light Snow",
+            "precip_pct": 75,
+            "wind": "SW 7 to 13 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,80?size=medium",
+            "snow_note": "New snow accumulation of around one inch possible."
           },
           {
             "name": "Sunday Night",
             "is_day": false,
-            "temp_f": 9,
-            "short": "Chance Light Snow",
-            "precip_pct": 52,
-            "wind": "WSW 10 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium",
-            "snow_note": "New snow accumulation of less than one inch possible."
+            "temp_f": 7,
+            "short": "Light Snow",
+            "precip_pct": 75,
+            "wind": "WSW 9 to 13 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,60?size=medium",
+            "snow_note": "New snow accumulation of 1 to 2 inches possible."
           },
           {
             "name": "Monday",
             "is_day": true,
-            "temp_f": 32,
+            "temp_f": 27,
             "short": "Chance Light Snow",
-            "precip_pct": 37,
+            "precip_pct": 32,
             "wind": "WSW 10 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium",
+            "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,20?size=medium",
+            "snow_note": "New snow accumulation of less than half an inch possible."
+          },
+          {
+            "name": "Monday Night",
+            "is_day": false,
+            "temp_f": 10,
+            "short": "Chance Light Snow",
+            "precip_pct": 33,
+            "wind": "SW 8 to 12 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium",
             "snow_note": "New snow accumulation of less than half an inch possible."
           }
         ],
-        "updated": "2026-12-08T06:31:19+00:00",
+        "updated": "2026-12-08T18:31:26+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.8852&lon=-110.8277"
       },
       "status": "ok"
@@ -1965,11 +1978,11 @@
         "longitude": -110.9278
       },
       "math_7d": {
-        "start": "2026-11-30 23:00",
-        "end": "2026-12-07 23:00",
+        "start": "2026-12-01 12:00",
+        "end": "2026-12-08 12:00",
         "threshold_in": 3.0,
-        "start_depth_in": 37.0,
-        "end_depth_in": 38.0,
+        "start_depth_in": 36.0,
+        "end_depth_in": 37.0,
         "steps": [
           {
             "t": "2026-12-02 04:00",
@@ -1991,124 +2004,114 @@
           }
         ]
       },
-      "as_of": "2026-12-07 23:00",
-      "current_snow_depth_in": 38.0,
-      "current_snow_depth_as_of": "2026-12-07 23:00",
+      "as_of": "2026-12-08 12:00",
+      "current_snow_depth_in": 37.0,
+      "current_snow_depth_as_of": "2026-12-08 12:00",
       "periods": {
         "last_12h": {
           "snowfall_in": 0,
-          "high_f": 21.9,
-          "low_f": 11.7,
+          "high_f": 19.9,
+          "low_f": 10.6,
           "snow_density_pct": null
         },
         "last_24h": {
           "snowfall_in": 0,
           "high_f": 21.9,
-          "low_f": 11.7,
+          "low_f": 10.6,
           "snow_density_pct": null
         },
         "last_48h": {
           "snowfall_in": 0,
           "high_f": 26.8,
-          "low_f": 11.5
+          "low_f": 10.6
         },
         "last_7d": {
           "snowfall_in": 9.0,
           "high_f": 31.6,
-          "low_f": 11.5
+          "low_f": 10.6
         }
       },
-      "updated_utc": "2026-12-08T08:13:38Z",
+      "updated_utc": "2026-12-08T20:33:37Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
-            "is_day": false,
-            "temp_f": 6,
-            "short": "Mostly Cloudy",
-            "precip_pct": 1,
-            "wind": "N 2 mph",
-            "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
-            "snow_note": null
-          },
-          {
-            "name": "Tuesday",
+            "name": "This Afternoon",
             "is_day": true,
-            "temp_f": 15,
-            "short": "Partly Sunny",
-            "precip_pct": 9,
-            "wind": "NW 2 to 6 mph",
+            "temp_f": 17,
+            "short": "Mostly Cloudy",
+            "precip_pct": 2,
+            "wind": "W 6 mph",
             "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-            "snow_note": null
+            "snow_note": "New snow accumulation of less than half an inch possible."
           },
           {
-            "name": "Tuesday Night",
+            "name": "Tonight",
             "is_day": false,
-            "temp_f": 12,
+            "temp_f": 16,
             "short": "Chance Snow Showers",
-            "precip_pct": 41,
-            "wind": "SW 8 to 28 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium",
-            "snow_note": "New snow accumulation of around one inch possible."
+            "precip_pct": 42,
+            "wind": "WSW 9 to 28 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,40?size=medium",
+            "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Wednesday",
             "is_day": true,
-            "temp_f": 21,
-            "short": "Chance Snow Showers",
-            "precip_pct": 26,
-            "wind": "WSW 7 to 18 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,20?size=medium",
-            "snow_note": "New snow accumulation of less than half an inch possible."
+            "temp_f": 20,
+            "short": "Chance Snow Showers then Partly Sunny",
+            "precip_pct": 24,
+            "wind": "W 7 to 17 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,20/bkn?size=medium",
+            "snow_note": "New snow accumulation of less than one inch possible."
           },
           {
             "name": "Wednesday Night",
             "is_day": false,
-            "temp_f": 17,
-            "short": "Chance Snow Showers",
-            "precip_pct": 29,
-            "wind": "SW 8 to 12 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium",
-            "snow_note": null
+            "temp_f": 19,
+            "short": "Slight Chance Snow Showers",
+            "precip_pct": 23,
+            "wind": "SW 9 to 14 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium",
+            "snow_note": "New snow accumulation of less than one inch possible."
           },
           {
             "name": "Thursday",
             "is_day": true,
-            "temp_f": 26,
-            "short": "Partly Sunny",
-            "precip_pct": 7,
-            "wind": "SSW 9 mph",
-            "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+            "temp_f": 25,
+            "short": "Mostly Sunny",
+            "precip_pct": 3,
+            "wind": "SSW 10 mph",
+            "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
             "snow_note": null
           },
           {
             "name": "Thursday Night",
             "is_day": false,
             "temp_f": 13,
-            "short": "Snow Showers",
-            "precip_pct": 94,
-            "wind": "SSW 14 to 29 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,90?size=medium",
+            "short": "Partly Cloudy then Snow Showers",
+            "precip_pct": 92,
+            "wind": "SSW 14 to 28 mph",
+            "icon": "https://api.weather.gov/icons/land/night/wind_sct/snow,90?size=medium",
             "snow_note": "New snow accumulation of 1 to 3 inches possible."
           },
           {
             "name": "Friday",
             "is_day": true,
-            "temp_f": 19,
+            "temp_f": 18,
             "short": "Snow Showers",
             "precip_pct": 100,
-            "wind": "WSW 13 to 29 mph",
+            "wind": "WSW 14 to 28 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium",
             "snow_note": "New snow accumulation of 5 to 9 inches possible."
           },
           {
             "name": "Friday Night",
             "is_day": false,
-            "temp_f": 4,
+            "temp_f": 5,
             "short": "Snow Showers",
             "precip_pct": 98,
-            "wind": "WSW 7 to 13 mph",
+            "wind": "WSW 7 to 14 mph",
             "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,90?size=medium",
             "snow_note": "New snow accumulation of 3 to 5 inches possible."
           },
@@ -2117,8 +2120,8 @@
             "is_day": true,
             "temp_f": 7,
             "short": "Snow Showers Likely",
-            "precip_pct": 68,
-            "wind": "WSW 8 mph",
+            "precip_pct": 72,
+            "wind": "WSW 9 mph",
             "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,50?size=medium",
             "snow_note": "New snow accumulation of 1 to 2 inches possible."
           },
@@ -2127,43 +2130,53 @@
             "is_day": false,
             "temp_f": 1,
             "short": "Chance Snow Showers",
-            "precip_pct": 28,
-            "wind": "SW 9 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium",
-            "snow_note": "New snow accumulation of less than half an inch possible."
+            "precip_pct": 39,
+            "wind": "SW 8 to 13 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,40?size=medium",
+            "snow_note": "New snow accumulation of around one inch possible."
           },
           {
             "name": "Sunday",
             "is_day": true,
-            "temp_f": 11,
+            "temp_f": 8,
             "short": "Snow Showers",
-            "precip_pct": 78,
-            "wind": "SW 10 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,80?size=medium",
-            "snow_note": "New snow accumulation of 1 to 3 inches possible."
+            "precip_pct": 83,
+            "wind": "SW 13 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium",
+            "snow_note": "New snow accumulation of 3 to 7 inches possible."
           },
           {
             "name": "Sunday Night",
             "is_day": false,
-            "temp_f": 7,
+            "temp_f": 6,
             "short": "Snow Showers",
-            "precip_pct": 78,
-            "wind": "SW 6 to 9 mph",
-            "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,60?size=medium",
-            "snow_note": "New snow accumulation of 3 to 5 inches possible."
+            "precip_pct": 83,
+            "wind": "SW 7 to 10 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,50?size=medium",
+            "snow_note": "New snow accumulation of 2 to 4 inches possible."
           },
           {
             "name": "Monday",
             "is_day": true,
-            "temp_f": 17,
-            "short": "Snow Showers Likely",
-            "precip_pct": 66,
-            "wind": "SW 6 to 10 mph",
-            "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,70?size=medium",
+            "temp_f": 15,
+            "short": "Chance Snow Showers",
+            "precip_pct": 54,
+            "wind": "SW 7 to 10 mph",
+            "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,50?size=medium",
             "snow_note": "New snow accumulation of 2 to 4 inches possible."
+          },
+          {
+            "name": "Monday Night",
+            "is_day": false,
+            "temp_f": 10,
+            "short": "Snow Showers Likely",
+            "precip_pct": 71,
+            "wind": "SW 10 to 15 mph",
+            "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium",
+            "snow_note": "New snow accumulation of 6 to 10 inches possible."
           }
         ],
-        "updated": "2026-12-08T07:47:13+00:00",
+        "updated": "2026-12-08T19:47:07+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=43.7793&lon=-110.9278"
       },
       "status": "ok"
@@ -2181,5 +2194,5 @@
     "bear-river",
     "grand-targhee"
   ],
-  "fetched_at_utc": "2026-12-08T08:13:38Z"
+  "fetched_at_utc": "2026-12-08T20:33:38Z"
 }

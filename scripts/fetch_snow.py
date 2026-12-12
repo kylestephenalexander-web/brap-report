@@ -5,6 +5,7 @@ Fetches hourly SNOTEL data for one or more stations and computes, per station:
     INCREASE in snow depth, ignoring wiggles smaller than NOISE_DEPTH_IN and ignoring all decreases
   - high / low observed air temperature over each of those windows
   - current total snow depth
+  - current snow water equivalent (SWE), the most recent reading in the hourly data
   - snow density (%) for the last 12h and 24h only: change in snow water equivalent
     divided by snowfall, both measured as the sum of hourly increases
 
@@ -312,7 +313,7 @@ def fetch_station(station):
 
         latest_dt = rows[-1]["dt"]
         current_depth, current_depth_dt = latest_value(rows, "snwd")
-        current_swe, _ = latest_value(rows, "wteq")
+        current_swe, current_swe_dt = latest_value(rows, "wteq")
 
         periods = {
             "last_12h": period_stats(rows, latest_dt, 12, current_depth, current_swe, with_density=True),
@@ -343,6 +344,8 @@ def fetch_station(station):
             "current_snow_depth_as_of": current_depth_dt.strftime("%Y-%m-%d %H:%M")
             if current_depth_dt
             else None,
+            "current_swe_in": round_or_none(current_swe),
+            "current_swe_as_of": current_swe_dt.strftime("%Y-%m-%d %H:%M") if current_swe_dt else None,
             "periods": periods,
             "updated_utc": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
             "forecast": fetch_forecast(station["lat"], station["lon"])

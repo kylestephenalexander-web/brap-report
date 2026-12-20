@@ -212,7 +212,9 @@
         "updated": "2026-12-20T05:56:40+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=41.8983&lon=-111.6296"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "chalk-creek-1": {
       "station": {
@@ -414,7 +416,9 @@
         "updated": "2026-12-20T05:56:40+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.8546&lon=-111.0477"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "farmington": {
       "station": {
@@ -609,7 +613,9 @@
         "updated": "2026-12-20T05:56:40+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.9746&lon=-111.8097"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "snowbird": {
       "station": {
@@ -823,7 +829,9 @@
         "updated": "2026-12-20T05:56:40+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.5691&lon=-111.6585"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "trial-lake": {
       "station": {
@@ -1031,7 +1039,9 @@
         "updated": "2026-12-20T05:56:40+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.6780&lon=-110.9487"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "togwotee-pass": {
       "station": {
@@ -1239,7 +1249,9 @@
         "updated": "2026-12-20T05:46:36+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=43.7490&lon=-110.0578"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "midway-valley": {
       "station": {
@@ -1434,7 +1446,9 @@
         "updated": "2026-12-20T05:56:40+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=37.5693&lon=-112.8385"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "bird-ranch": {
       "station": {
@@ -1637,7 +1651,9 @@
         "updated": "2026-12-20T05:46:36+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=42.9641&lon=-110.6099"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "bear-river": {
       "station": {
@@ -1839,7 +1855,9 @@
         "updated": "2026-12-20T05:56:40+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.8852&lon=-110.8277"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "grand-targhee": {
       "station": {
@@ -2059,7 +2077,9 @@
         "updated": "2026-12-20T05:46:36+00:00",
         "url": "https://forecast.weather.gov/MapClick.php?lat=43.7793&lon=-110.9278"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     }
   },
   "station_order": [
@@ -2074,5 +2094,5 @@
     "bear-river",
     "grand-targhee"
   ],
-  "fetched_at_utc": "2026-12-20T06:21:55Z"
+  "fetched_at_utc": "2026-12-20T13:39:27Z"
 }

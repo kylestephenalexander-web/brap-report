@@ -67,7 +67,9 @@
         "status": "error",
         "error": "No coordinates for this station"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "chalk-creek-1": {
       "station": {
@@ -124,7 +126,9 @@
         "status": "error",
         "error": "No coordinates for this station"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "farmington": {
       "station": {
@@ -174,7 +178,9 @@
         "status": "error",
         "error": "No coordinates for this station"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "snowbird": {
       "station": {
@@ -243,7 +249,9 @@
         "status": "error",
         "error": "No coordinates for this station"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "trial-lake": {
       "station": {
@@ -306,7 +314,9 @@
         "status": "error",
         "error": "No coordinates for this station"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "togwotee-pass": {
       "station": {
@@ -369,7 +379,9 @@
         "status": "error",
         "error": "No coordinates for this station"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "midway-valley": {
       "station": {
@@ -419,7 +431,9 @@
         "status": "error",
         "error": "No coordinates for this station"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "bird-ranch": {
       "station": {
@@ -624,7 +638,7 @@
       },
       "status": "ok",
       "stale": true,
-      "stale_error": "The read operation timed out"
+      "stale_error": "<urlopen error timed out>"
     },
     "bear-river": {
       "station": {
@@ -681,7 +695,9 @@
         "status": "error",
         "error": "No coordinates for this station"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     },
     "grand-targhee": {
       "station": {
@@ -756,7 +772,9 @@
         "status": "error",
         "error": "No coordinates for this station"
       },
-      "status": "ok"
+      "status": "ok",
+      "stale": true,
+      "stale_error": "<urlopen error timed out>"
     }
   },
   "station_order": [
@@ -771,5 +789,5 @@
     "bear-river",
     "grand-targhee"
   ],
-  "fetched_at_utc": "2026-12-20T22:29:17Z"
+  "fetched_at_utc": "2026-12-21T02:26:03Z"
 }

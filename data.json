@@ -64,7 +64,7 @@
           "low_f": -1.8
         }
       },
-      "updated_utc": "2026-12-23T12:40:45Z",
+      "updated_utc": "2026-12-23T12:46:45Z",
       "forecast": {
         "status": "ok",
         "periods": [
@@ -272,7 +272,7 @@
           "low_f": -0.4
         }
       },
-      "updated_utc": "2026-12-23T12:40:45Z",
+      "updated_utc": "2026-12-23T12:46:45Z",
       "forecast": {
         "status": "ok",
         "periods": [
@@ -486,7 +486,7 @@
           "low_f": 2.1
         }
       },
-      "updated_utc": "2026-12-23T12:40:46Z",
+      "updated_utc": "2026-12-23T12:46:45Z",
       "forecast": {
         "status": "ok",
         "periods": [
@@ -712,17 +712,17 @@
           "low_f": 3.2
         }
       },
-      "updated_utc": "2026-12-23T12:40:45Z",
+      "updated_utc": "2026-12-23T12:46:45Z",
       "forecast": {
         "status": "ok",
         "periods": [
           {
-            "name": "Overnight",
+            "name": "Tonight",
             "is_day": false,
             "temp_f": 0,
             "short": "Mostly Cloudy",
             "precip_pct": 4,
-            "wind": "W 3 mph",
+            "wind": "WNW 5 mph",
             "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
             "snow_note": null
           },
@@ -914,7 +914,7 @@
           "low_f": -6.0
         }
       },
-      "updated_utc": "2026-12-23T12:40:47Z",
+      "updated_utc": "2026-12-23T12:46:45Z",
       "forecast": {
         "status": "ok",
         "periods": [
@@ -1116,7 +1116,7 @@
           "low_f": -9.8
         }
       },
-      "updated_utc": "2026-12-23T12:40:47Z",
+      "updated_utc": "2026-12-23T12:46:45Z",
       "forecast": {
         "status": "ok",
         "periods": [
@@ -1324,7 +1324,7 @@
           "low_f": -2.9
         }
       },
-      "updated_utc": "2026-12-23T12:40:47Z",
+      "updated_utc": "2026-12-23T12:46:45Z",
       "forecast": {
         "status": "ok",
         "periods": [
@@ -1527,7 +1527,7 @@
           "low_f": -5.8
         }
       },
-      "updated_utc": "2026-12-23T12:40:47Z",
+      "updated_utc": "2026-12-23T12:46:46Z",
       "forecast": {
         "status": "ok",
         "periods": [
@@ -1729,7 +1729,7 @@
           "low_f": -11.7
         }
       },
-      "updated_utc": "2026-12-23T12:40:48Z",
+      "updated_utc": "2026-12-23T12:46:46Z",
       "forecast": {
         "status": "ok",
         "periods": [
@@ -1943,7 +1943,7 @@
           "low_f": -5.1
         }
       },
-      "updated_utc": "2026-12-23T12:40:48Z",
+      "updated_utc": "2026-12-23T12:46:46Z",
       "forecast": {
         "status": "ok",
         "periods": [
@@ -2106,5 +2106,5 @@
     "bear-river",
     "grand-targhee"
   ],
-  "fetched_at_utc": "2026-12-23T12:40:50Z"
+  "fetched_at_utc": "2026-12-23T12:46:47Z"
 }
